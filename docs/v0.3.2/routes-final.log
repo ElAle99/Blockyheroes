@@ -1,0 +1,140 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+LEVEL AUDIT hero=0 stage=0 bounds=0..108000 stars=[(950.0, 335.0), (50045.45, 315.0), (97181.82, 335.0)] portal=(107870.0, 520.0)
+STAR COLLECTED hero=0 stage=0 count=1 position=(948.0374, 370.2336)
+ROUTE STATUS 0/0 60.0s x=20185 stars=1 hp=1 retries=0 power=
+ROUTE STATUS 0/0 120.0s x=35422 stars=1 hp=3 retries=1 power=bounce
+STAR COLLECTED hero=0 stage=0 count=2 position=(50046.61, 354.192)
+ROUTE STATUS 0/0 180.0s x=55223 stars=2 hp=2 retries=1 power=bounce
+ROUTE STATUS 0/0 240.0s x=69224 stars=2 hp=3 retries=2 power=bounce
+ROUTE STATUS 0/0 300.0s x=91052 stars=2 hp=1 retries=2 power=
+STAR COLLECTED hero=0 stage=0 count=3 position=(97179.66, 370.2336)
+ROUTE STATUS 0/0 360.0s x=107759 stars=3 hp=3 retries=3 power=bounce
+PASS ROUTE: hero=0 stage=0 seconds=360.1 retries=3 powers=2 hp=3
+LEVEL AUDIT hero=0 stage=1 bounds=0..114000 stars=[(850.0, 335.0), (48750.0, 315.0), (94500.0, 335.0)] portal=(113870.0, 520.0)
+STAR COLLECTED hero=0 stage=1 count=1 position=(847.5641, 370.2347)
+ROUTE STATUS 0/1 60.0s x=20852 stars=1 hp=1 retries=0 power=strike
+ROUTE STATUS 0/1 120.0s x=40920 stars=1 hp=1 retries=0 power=strike
+STAR COLLECTED hero=0 stage=1 count=2 position=(48752.71, 354.192)
+ROUTE STATUS 0/1 180.0s x=59891 stars=2 hp=3 retries=1 power=strike
+ROUTE STATUS 0/1 240.0s x=81002 stars=2 hp=3 retries=1 power=strike
+STAR COLLECTED hero=0 stage=1 count=3 position=(94498.79, 370.2336)
+ROUTE STATUS 0/1 300.0s x=102071 stars=3 hp=3 retries=1 power=strike
+PASS ROUTE: hero=0 stage=1 seconds=335.8 retries=1 powers=1 hp=3
+LEVEL AUDIT hero=0 stage=2 bounds=0..120000 stars=[(850.0, 335.0), (47653.85, 315.0), (92230.77, 335.0)] portal=(119870.0, 520.0)
+STAR COLLECTED hero=0 stage=2 count=1 position=(847.5636, 370.2336)
+ROUTE STATUS 0/2 60.0s x=20920 stars=1 hp=2 retries=0 power=shield
+ROUTE STATUS 0/2 120.0s x=41019 stars=1 hp=2 retries=0 power=shield
+STAR COLLECTED hero=0 stage=2 count=2 position=(47657.14, 354.192)
+ROUTE STATUS 0/2 180.0s x=61029 stars=2 hp=1 retries=0 power=strike
+ROUTE STATUS 0/2 240.0s x=82033 stars=2 hp=1 retries=0 power=strike
+STAR COLLECTED hero=0 stage=2 count=3 position=(92229.69, 370.2336)
+ROUTE STATUS 0/2 300.0s x=102306 stars=3 hp=1 retries=0 power=strike
+ROUTE STATUS 0/2 360.0s x=119247 stars=3 hp=1 retries=1 power=
+PASS ROUTE: hero=0 stage=2 seconds=362.5 retries=1 powers=4 hp=1
+LEVEL AUDIT hero=1 stage=0 bounds=0..108000 stars=[(950.0, 335.0), (50045.45, 315.0), (97181.82, 335.0)] portal=(107870.0, 520.0)
+STAR COLLECTED hero=1 stage=0 count=1 position=(928.629, 354.6147)
+ROUTE STATUS 1/0 60.0s x=7502 stars=1 hp=3 retries=2 power=dash
+ROUTE STATUS 1/0 120.0s x=25502 stars=1 hp=2 retries=2 power=dash
+ROUTE STATUS 1/0 180.0s x=43509 stars=1 hp=1 retries=2 power=dash
+STAR COLLECTED hero=1 stage=0 count=2 position=(50028.18, 345.501)
+ROUTE STATUS 1/0 240.0s x=60350 stars=2 hp=2 retries=3 power=dash
+ROUTE STATUS 1/0 300.0s x=78355 stars=2 hp=1 retries=3 power=dash
+ROUTE STATUS 1/0 360.0s x=89892 stars=2 hp=3 retries=4 power=dash
+STAR COLLECTED hero=1 stage=0 count=3 position=(97158.1, 354.6147)
+PASS ROUTE: hero=1 stage=0 seconds=419.7 retries=4 powers=2 hp=1
+LEVEL AUDIT hero=1 stage=1 bounds=0..114000 stars=[(850.0, 335.0), (48750.0, 315.0), (94500.0, 335.0)] portal=(113870.0, 520.0)
+STAR COLLECTED hero=1 stage=1 count=1 position=(828.6297, 358.1227)
+ROUTE STATUS 1/1 60.0s x=16797 stars=1 hp=3 retries=0 power=strike
+ROUTE STATUS 1/1 120.0s x=33844 stars=1 hp=2 retries=0 power=strike
+STAR COLLECTED hero=1 stage=1 count=2 position=(48732.43, 345.501)
+ROUTE STATUS 1/1 180.0s x=50075 stars=2 hp=1 retries=0 power=strike
+ROUTE STATUS 1/1 240.0s x=67590 stars=2 hp=1 retries=0 power=strike
+ROUTE STATUS 1/1 300.0s x=79345 stars=2 hp=3 retries=1 power=strike
+STAR COLLECTED hero=1 stage=1 count=3 position=(94477.6, 354.6147)
+ROUTE STATUS 1/1 360.0s x=97008 stars=3 hp=3 retries=1 power=strike
+PASS ROUTE: hero=1 stage=1 seconds=416.3 retries=1 powers=1 hp=3
+LEVEL AUDIT hero=1 stage=2 bounds=0..120000 stars=[(850.0, 335.0), (47653.85, 315.0), (92230.77, 335.0)] portal=(119870.0, 520.0)
+STAR COLLECTED hero=1 stage=2 count=1 position=(828.6288, 354.6147)
+ROUTE STATUS 1/2 60.0s x=18241 stars=1 hp=3 retries=0 power=shield
+ROUTE STATUS 1/2 120.0s x=34527 stars=1 hp=3 retries=0 power=shield
+STAR COLLECTED hero=1 stage=2 count=2 position=(47636.86, 345.501)
+ROUTE STATUS 1/2 180.0s x=50790 stars=2 hp=2 retries=0 power=shield
+ROUTE STATUS 1/2 240.0s x=69212 stars=2 hp=2 retries=0 power=strike
+ROUTE STATUS 1/2 300.0s x=87140 stars=2 hp=2 retries=0 power=strike
+STAR COLLECTED hero=1 stage=2 count=3 position=(92209.41, 354.6147)
+ROUTE STATUS 1/2 360.0s x=103898 stars=3 hp=2 retries=0 power=strike
+ROUTE STATUS 1/2 420.0s x=119167 stars=3 hp=3 retries=1 power=strike
+PASS ROUTE: hero=1 stage=2 seconds=429.2 retries=1 powers=4 hp=2
+LEVEL AUDIT hero=2 stage=0 bounds=0..108000 stars=[(950.0, 335.0), (50045.45, 315.0), (97181.82, 335.0)] portal=(107870.0, 520.0)
+STAR COLLECTED hero=2 stage=0 count=1 position=(927.4705, 352.7808)
+ROUTE STATUS 2/0 60.0s x=17602 stars=1 hp=3 retries=0 power=
+ROUTE STATUS 2/0 120.0s x=34402 stars=1 hp=1 retries=0 power=bounce
+ROUTE STATUS 2/0 180.0s x=48352 stars=1 hp=4 retries=1 power=bounce
+STAR COLLECTED hero=2 stage=0 count=2 position=(50029.28, 346.5521)
+ROUTE STATUS 2/0 240.0s x=62105 stars=2 hp=1 retries=1 power=bounce
+ROUTE STATUS 2/0 300.0s x=73811 stars=2 hp=2 retries=2 power=bounce
+ROUTE STATUS 2/0 360.0s x=91456 stars=2 hp=2 retries=2 power=
+STAR COLLECTED hero=2 stage=0 count=3 position=(97159.02, 352.7808)
+ROUTE STATUS 2/0 420.0s x=103931 stars=3 hp=4 retries=3 power=bounce
+PASS ROUTE: hero=2 stage=0 seconds=433.8 retries=3 powers=2 hp=4
+LEVEL AUDIT hero=2 stage=1 bounds=0..114000 stars=[(850.0, 335.0), (48750.0, 315.0), (94500.0, 335.0)] portal=(113870.0, 520.0)
+STAR COLLECTED hero=2 stage=1 count=1 position=(825.6664, 361.3576)
+ROUTE STATUS 2/1 60.0s x=16598 stars=1 hp=4 retries=0 power=strike
+ROUTE STATUS 2/1 120.0s x=33033 stars=1 hp=4 retries=0 power=strike
+STAR COLLECTED hero=2 stage=1 count=2 position=(48734.64, 346.5521)
+ROUTE STATUS 2/1 180.0s x=49621 stars=2 hp=3 retries=0 power=strike
+ROUTE STATUS 2/1 240.0s x=65634 stars=2 hp=3 retries=0 power=strike
+ROUTE STATUS 2/1 300.0s x=82349 stars=2 hp=3 retries=0 power=strike
+STAR COLLECTED hero=2 stage=1 count=3 position=(94475.45, 357.003)
+ROUTE STATUS 2/1 360.0s x=99257 stars=3 hp=2 retries=0 power=strike
+PASS ROUTE: hero=2 stage=1 seconds=412.0 retries=0 powers=1 hp=2
+LEVEL AUDIT hero=2 stage=2 bounds=0..120000 stars=[(850.0, 335.0), (47653.85, 315.0), (92230.77, 335.0)] portal=(119870.0, 520.0)
+STAR COLLECTED hero=2 stage=2 count=1 position=(825.6675, 357.003)
+ROUTE STATUS 2/2 60.0s x=16186 stars=1 hp=4 retries=0 power=shield
+ROUTE STATUS 2/2 120.0s x=32913 stars=1 hp=4 retries=0 power=shield
+STAR COLLECTED hero=2 stage=2 count=2 position=(47638.32, 346.5521)
+ROUTE STATUS 2/2 180.0s x=49151 stars=2 hp=4 retries=0 power=shield
+ROUTE STATUS 2/2 240.0s x=66850 stars=2 hp=4 retries=0 power=strike
+ROUTE STATUS 2/2 300.0s x=83635 stars=2 hp=4 retries=0 power=strike
+STAR COLLECTED hero=2 stage=2 count=3 position=(92206.8, 357.003)
+ROUTE STATUS 2/2 360.0s x=100218 stars=3 hp=4 retries=0 power=strike
+ROUTE STATUS 2/2 420.0s x=116578 stars=3 hp=4 retries=0 power=strike
+PASS ROUTE: hero=2 stage=2 seconds=444.5 retries=0 powers=4 hp=2
+LEVEL AUDIT hero=3 stage=0 bounds=0..108000 stars=[(950.0, 335.0), (50045.45, 315.0), (97181.82, 335.0)] portal=(107870.0, 520.0)
+STAR COLLECTED hero=3 stage=0 count=1 position=(936.4354, 367.2331)
+ROUTE STATUS 3/0 60.0s x=19476 stars=1 hp=2 retries=0 power=
+ROUTE STATUS 3/0 120.0s x=34858 stars=1 hp=3 retries=1 power=bounce
+STAR COLLECTED hero=3 stage=0 count=2 position=(50038.23, 352.5803)
+ROUTE STATUS 3/0 180.0s x=53401 stars=2 hp=1 retries=1 power=bounce
+ROUTE STATUS 3/0 240.0s x=65478 stars=2 hp=1 retries=2 power=bounce
+ROUTE STATUS 3/0 300.0s x=77112 stars=2 hp=2 retries=3 power=bounce
+ROUTE STATUS 3/0 360.0s x=96538 stars=2 hp=2 retries=3 power=
+STAR COLLECTED hero=3 stage=0 count=3 position=(97167.71, 367.2331)
+PASS ROUTE: hero=3 stage=0 seconds=396.4 retries=3 powers=2 hp=1
+LEVEL AUDIT hero=3 stage=1 bounds=0..114000 stars=[(850.0, 335.0), (48750.0, 315.0), (94500.0, 335.0)] portal=(113870.0, 520.0)
+STAR COLLECTED hero=3 stage=1 count=1 position=(835.8553, 367.2331)
+ROUTE STATUS 3/1 60.0s x=17628 stars=1 hp=3 retries=0 power=strike
+ROUTE STATUS 3/1 120.0s x=35285 stars=1 hp=3 retries=0 power=strike
+STAR COLLECTED hero=3 stage=1 count=2 position=(48742.74, 352.5804)
+ROUTE STATUS 3/1 180.0s x=53369 stars=2 hp=2 retries=0 power=strike
+ROUTE STATUS 3/1 240.0s x=66123 stars=2 hp=1 retries=0 power=strike
+ROUTE STATUS 3/1 300.0s x=74343 stars=2 hp=2 retries=1 power=strike
+ROUTE STATUS 3/1 360.0s x=92062 stars=2 hp=1 retries=1 power=strike
+STAR COLLECTED hero=3 stage=1 count=3 position=(94485.86, 367.2331)
+ROUTE STATUS 3/1 420.0s x=109537 stars=3 hp=1 retries=1 power=strike
+PASS ROUTE: hero=3 stage=1 seconds=433.7 retries=1 powers=1 hp=1
+LEVEL AUDIT hero=3 stage=2 bounds=0..120000 stars=[(850.0, 335.0), (47653.85, 315.0), (92230.77, 335.0)] portal=(119870.0, 520.0)
+STAR COLLECTED hero=3 stage=2 count=1 position=(835.855, 367.2331)
+ROUTE STATUS 3/2 60.0s x=18553 stars=1 hp=2 retries=0 power=shield
+ROUTE STATUS 3/2 120.0s x=37150 stars=1 hp=2 retries=0 power=shield
+STAR COLLECTED hero=3 stage=2 count=2 position=(47647.05, 352.5803)
+ROUTE STATUS 3/2 180.0s x=55685 stars=2 hp=2 retries=0 power=dash
+ROUTE STATUS 3/2 240.0s x=74893 stars=2 hp=2 retries=0 power=strike
+STAR COLLECTED hero=3 stage=2 count=3 position=(92216.59, 367.2331)
+ROUTE STATUS 3/2 300.0s x=93485 stars=3 hp=2 retries=0 power=strike
+ROUTE STATUS 3/2 360.0s x=106360 stars=3 hp=3 retries=1 power=strike
+PASS ROUTE: hero=3 stage=2 seconds=416.0 retries=1 powers=4 hp=1
+ROUTES: 12/12 complete; physical movement, acquired powers, normal checkpoint retries; no test teleport or altered health

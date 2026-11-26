@@ -1,0 +1,30 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS ADVENTURE: Puente colapsa con pisada física
+PASS ADVENTURE: Puente se recupera sin bloqueo permanente
+PASS ADVENTURE: E permite agarrar una liana
+PASS ADVENTURE: Balanceo desplaza realmente al jugador
+PASS ADVENTURE: Soltar liana transmite impulso y devuelve control
+PASS ADVENTURE: Hongo gigante impulsa físicamente
+PASS ADVENTURE: Cinta transporta al personaje detenido
+PASS ADVENTURE: Láser anuncia, dispara y permite pasar
+PASS ADVENTURE: Patrón temporal determinista
+PASS ADVENTURE: Ventana segura del láser no causa daño
+PASS ADVENTURE: Haz activo causa daño por detección física
+PASS ADVENTURE: Interruptor detiene peligros temporalmente
+PASS ADVENTURE: Transportar caja activa botón y abre puerta
+PASS ADVENTURE: Alarma se activa tras aviso de tres segundos
+PASS ADVENTURE: Compuerta de alarma cierra su colisión al agotarse el tiempo
+PASS ADVENTURE: Alarma agotada permite reintentar desde checkpoint
+PASS ADVENTURE: Jefe recorre tres fases con señales reales
+PASS ADVENTURE: Fase final requiere poder para causar daño
+PASS ADVENTURE: Golpe de poder derrota al jefe final
+PASS ADVENTURE: Suministro recuperable anterior a barrera 0/dash
+PASS ADVENTURE: Suministro recuperable anterior a barrera 0/dash
+PASS ADVENTURE: Suministro recuperable anterior a barrera 1/strike
+PASS ADVENTURE: Suministro recuperable anterior a barrera 2/glide
+PASS ADVENTURE: Suministro recuperable anterior a barrera 2/dash
+PASS ADVENTURE: Suministro recuperable anterior a barrera 2/strike
+ADVENTURE: 25 verificaciones aprobadas

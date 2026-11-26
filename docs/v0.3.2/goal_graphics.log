@@ -1,0 +1,30 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 581.83 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3050 Laptop GPU
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS GOAL GRAPHICS: Preparación start
+PASS GOAL GRAPHICS: Captura 0-start
+PASS GOAL GRAPHICS: Preparación middle
+PASS GOAL GRAPHICS: Captura 0-middle
+PASS GOAL GRAPHICS: Preparación end
+PASS GOAL GRAPHICS: Captura 0-end
+PASS GOAL GRAPHICS: Caminar hasta el portal muestra resultados
+PASS GOAL GRAPHICS: Captura 0-results
+PASS GOAL GRAPHICS: Preparación start
+PASS GOAL GRAPHICS: Captura 1-start
+PASS GOAL GRAPHICS: Preparación middle
+PASS GOAL GRAPHICS: Captura 1-middle
+PASS GOAL GRAPHICS: Preparación end
+PASS GOAL GRAPHICS: Captura 1-end
+PASS GOAL GRAPHICS: Caminar hasta el portal muestra resultados
+PASS GOAL GRAPHICS: Captura 1-results
+PASS GOAL GRAPHICS: Preparación start
+PASS GOAL GRAPHICS: Captura 2-start
+PASS GOAL GRAPHICS: Preparación middle
+PASS GOAL GRAPHICS: Captura 2-middle
+PASS GOAL GRAPHICS: Preparación end
+PASS GOAL GRAPHICS: Captura 2-end
+PASS GOAL GRAPHICS: Caminar hasta el portal muestra resultados
+PASS GOAL GRAPHICS: Captura 2-results
+GOAL GRAPHICS: 24 verificaciones aprobadas

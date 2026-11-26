@@ -1,0 +1,48 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 581.83 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3050 Laptop GPU
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS MUSIC: Buses Music y SFX independientes
+PASS MUSIC: Dos slots fijos para crossfade controlado
+PASS MUSIC: OGG reproducido y bucle activo: menu
+PASS MUSIC: Duración OGG válida: menu
+PASS MUSIC: Solicitar misma pista conserva posición: menu
+PASS MUSIC: Una sola canción al terminar transición: menu
+PASS MUSIC: Bucle real cruza final sin reiniciar manualmente: menu
+PASS MUSIC: Señal continua alrededor de unión (<100 ms de silencio): menu
+PASS MUSIC: Pausa conserva cursor: menu
+PASS MUSIC: Reanuda sin reiniciar: menu
+PASS MUSIC: OGG reproducido y bucle activo: forest
+PASS MUSIC: Duración OGG válida: forest
+PASS MUSIC: Solicitar misma pista conserva posición: forest
+PASS MUSIC: Una sola canción al terminar transición: forest
+PASS MUSIC: Bucle real cruza final sin reiniciar manualmente: forest
+PASS MUSIC: Señal continua alrededor de unión (<100 ms de silencio): forest
+PASS MUSIC: Pausa conserva cursor: forest
+PASS MUSIC: Reanuda sin reiniciar: forest
+PASS MUSIC: OGG reproducido y bucle activo: factory
+PASS MUSIC: Duración OGG válida: factory
+PASS MUSIC: Solicitar misma pista conserva posición: factory
+PASS MUSIC: Una sola canción al terminar transición: factory
+PASS MUSIC: Bucle real cruza final sin reiniciar manualmente: factory
+PASS MUSIC: Señal continua alrededor de unión (<100 ms de silencio): factory
+PASS MUSIC: Pausa conserva cursor: factory
+PASS MUSIC: Reanuda sin reiniciar: factory
+PASS MUSIC: OGG reproducido y bucle activo: castle
+PASS MUSIC: Duración OGG válida: castle
+PASS MUSIC: Solicitar misma pista conserva posición: castle
+PASS MUSIC: Una sola canción al terminar transición: castle
+PASS MUSIC: Bucle real cruza final sin reiniciar manualmente: castle
+PASS MUSIC: Señal continua alrededor de unión (<100 ms de silencio): castle
+PASS MUSIC: Pausa conserva cursor: castle
+PASS MUSIC: Reanuda sin reiniciar: castle
+PASS MUSIC: Cambios rápidos no dejan pistas huérfanas
+PASS MUSIC: Reintentar nivel no reinicia ni duplica música
+PASS MUSIC: Checkpoint conserva música y slots
+PASS MUSIC: Pausa del juego pausa música por defecto
+PASS MUSIC: Sliders reales ajustan y guardan Music/SFX
+PASS MUSIC: Opción permite continuar música durante pausa
+PASS MUSIC: Preferencias se recuperan del archivo
+PASS MUSIC: Música a cero no silencia efectos
+MUSIC: 42 verificaciones aprobadas

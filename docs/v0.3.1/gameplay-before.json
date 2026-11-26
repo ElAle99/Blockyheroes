@@ -1,0 +1,27 @@
+﻿[
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "CDF77904B7F1B955396B744C6D27DE5A8E605689F45D8291BCE8FB82BF90C6E2",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\jUEGO 2D Eliel Blocky Heroes\\scripts\\hero.gd"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "C8AD5A97F4540CF48FEDEC897F19F41037088379CDDB4C2B2701D9E144C2D1AB",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\jUEGO 2D Eliel Blocky Heroes\\scripts\\abilities\\power_controller.gd"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "ED0F76DDF7C69BF9A5FB0E63FBAE648F4EBA3DFF2C92EBD52C49DE2D7953275C",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\jUEGO 2D Eliel Blocky Heroes\\levels\\levels.gd"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "95C3587F59652889F11162264523F095E772F8B95676DCEFEE2FEDE22715F1E3",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\jUEGO 2D Eliel Blocky Heroes\\levels\\adventure_layout.gd"
+    },
+    {
+        "Algorithm":  "SHA256",
+        "Hash":  "9BF650E5A8AD21F94E99B55AA08C652EB6D54A7EAFE1E01FEF113A1761A017D4",
+        "Path":  "C:\\Users\\Eliel Alegria\\Documents\\jUEGO 2D Eliel Blocky Heroes\\scripts\\components\\platform.gd"
+    }
+]

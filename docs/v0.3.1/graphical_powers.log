@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 581.83 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3050 Laptop GPU
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS GRAPHIC POWER: Q activa impulso desde teclado
+PASS GRAPHIC POWER: Captura 0-power
+PASS GRAPHIC POWER: Impulso de teclado rompe barrera
+PASS GRAPHIC POWER: Escudo intercepta proyectil real
+PASS GRAPHIC POWER: Captura 0-shield
+PASS GRAPHIC POWER: Captura 1-mechanisms
+PASS GRAPHIC POWER: Captura 1-alarm
+PASS GRAPHIC POWER: Alarma gráfica con cuenta atrás
+PASS GRAPHIC POWER: Planeo de teclado abre ruta ascendente
+PASS GRAPHIC POWER: Captura 2-wind
+PASS GRAPHIC POWER: Captura 2-phase3
+PASS GRAPHIC POWER: Golpe final de teclado y celebración
+PASS GRAPHIC POWER: Captura 2-boss
+GRAPHICAL POWERS: 13 verificaciones aprobadas

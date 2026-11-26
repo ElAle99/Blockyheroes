@@ -1,0 +1,157 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+[   0% ] first_scan_filesystem | Started Inicialización del proyecto (5 steps)
+[   0% ] first_scan_filesystem | Escaneando la estructura del archivo...
+[  16% ] first_scan_filesystem | Cargando nombres de clases globales...
+[  33% ] first_scan_filesystem | Verificando GDExtensions...
+[  50% ] first_scan_filesystem | Creando scripts de carga automática...
+[  66% ] first_scan_filesystem | Inicializando plugins...
+[  83% ] first_scan_filesystem | Iniciando escaneo de archivos...
+[ DONE ] first_scan_filesystem
+
+[   0% ] _update_scan_actions | Started Escaneando acciones... (14 steps)
+[   0% ] _update_scan_actions | icon.png
+[   6% ] _update_scan_actions | 2-boss.png
+[  13% ] _update_scan_actions | 0.png
+[  20% ] _update_scan_actions | 1-detail.png
+[  26% ] _update_scan_actions | 1.png
+[  33% ] _update_scan_actions | 2-boss.png
+[  40% ] _update_scan_actions | 2.png
+[  46% ] _update_scan_actions | characters.png
+[  53% ] _update_scan_actions | defeat.png
+[  60% ] _update_scan_actions | input-jump.png
+[  66% ] _update_scan_actions | levels.png
+[  73% ] _update_scan_actions | menu.png
+[  80% ] _update_scan_actions | pause.png
+[  86% ] _update_scan_actions | results.png
+[ DONE ] _update_scan_actions
+
+[   0% ] reimport | Started (Re)Importación de Assets (14 steps)
+[   0% ] reimport | Preparando archivos para reimportarlos...
+[   6% ] reimport | Preparando archivos para reimportarlos...
+[  13% ] reimport | Preparando archivos para reimportarlos...
+[  20% ] reimport | Preparando archivos para reimportarlos...
+[  26% ] reimport | Preparando archivos para reimportarlos...
+[  33% ] reimport | Preparando archivos para reimportarlos...
+[  40% ] reimport | Preparando archivos para reimportarlos...
+[  46% ] reimport | Preparando archivos para reimportarlos...
+[  53% ] reimport | Preparando archivos para reimportarlos...
+[  60% ] reimport | Preparando archivos para reimportarlos...
+[  66% ] reimport | Preparando archivos para reimportarlos...
+[  73% ] reimport | Preparando archivos para reimportarlos...
+[  80% ] reimport | Preparando archivos para reimportarlos...
+[  86% ] reimport | Preparando archivos para reimportarlos...
+[   0% ] reimport | Ejecutando operaciones de pre-reimportación...
+[   0% ] reimport | icon.png
+[   6% ] reimport | 2-boss.png
+[  13% ] reimport | 0.png
+[  20% ] reimport | 1-detail.png
+[  26% ] reimport | 1.png
+[  33% ] reimport | 2-boss.png
+[  40% ] reimport | 2.png
+[  46% ] reimport | characters.png
+[  53% ] reimport | defeat.png
+[  60% ] reimport | input-jump.png
+[  66% ] reimport | levels.png
+[  73% ] reimport | menu.png
+[  80% ] reimport | pause.png
+[  86% ] reimport | results.png
+[  93% ] reimport | Finalizando la importación de recursos...
+[ DONE ] reimport
+
+[   0% ] reimport | Started (Re)Importación de Assets (14 steps)
+[   0% ] reimport | Ejecutando operaciones post-reimportación...
+[ DONE ] reimport
+
+[   0% ] savepack | Started Empaquetando (102 steps)
+[   1% ] savepack | Almacenando Archivo: res://.godot/imported/hurt.wav-e638edfaf88190ba3ffee0adc26b7375.sample
+[   1% ] savepack | Almacenando Archivo: res://assets/audio/hurt.wav.import
+[   3% ] savepack | Almacenando Archivo: res://.godot/imported/jump.wav-7ea4d93114fa52c0b9979f6b2117f13f.sample
+[   3% ] savepack | Almacenando Archivo: res://assets/audio/jump.wav.import
+[   5% ] savepack | Almacenando Archivo: res://.godot/imported/music.wav-2937b162566447d772a8d6d8478cb5b0.sample
+[   5% ] savepack | Almacenando Archivo: res://assets/audio/music.wav.import
+[   8% ] savepack | Almacenando Archivo: res://.godot/imported/star.wav-e7166bcaafb9a6f06e64a7a98ef47ff8.sample
+[   8% ] savepack | Almacenando Archivo: res://assets/audio/star.wav.import
+[  10% ] savepack | Almacenando Archivo: res://.godot/imported/switch.wav-07ea2fe3a03d6c5abe64ad25d70092f8.sample
+[  10% ] savepack | Almacenando Archivo: res://assets/audio/switch.wav.import
+[  12% ] savepack | Almacenando Archivo: res://.godot/imported/win.wav-ed9b591a574a24bf30e29686ed78ad6a.sample
+[  12% ] savepack | Almacenando Archivo: res://assets/audio/win.wav.import
+[  15% ] savepack | Almacenando Archivo: res://.godot/imported/bloop.png-ef433a4f43dabd37730339d7db977880.ctex
+[  15% ] savepack | Almacenando Archivo: res://assets/characters/bloop.png.import
+[  17% ] savepack | Almacenando Archivo: res://.godot/imported/luma.png-8113c06645e9a7825a100cea408bf483.ctex
+[  17% ] savepack | Almacenando Archivo: res://assets/characters/luma.png.import
+[  20% ] savepack | Almacenando Archivo: res://.godot/imported/niko.png-9e8629cf2cd30821fb22bde29acd6901.ctex
+[  20% ] savepack | Almacenando Archivo: res://assets/characters/niko.png.import
+[  22% ] savepack | Almacenando Archivo: res://.godot/imported/trix.png-f5b1fac51d03c22c4c2a1911d66c143c.ctex
+[  22% ] savepack | Almacenando Archivo: res://assets/characters/trix.png.import
+[  24% ] savepack | Almacenando Archivo: res://.godot/imported/enemy_0.png-1dde6dfca17ba56288236f0724f79e43.ctex
+[  24% ] savepack | Almacenando Archivo: res://assets/enemies/enemy_0.png.import
+[  27% ] savepack | Almacenando Archivo: res://.godot/imported/enemy_1.png-060734278f9c66acdedce7c599a2ffbd.ctex
+[  27% ] savepack | Almacenando Archivo: res://assets/enemies/enemy_1.png.import
+[  29% ] savepack | Almacenando Archivo: res://.godot/imported/enemy_2.png-01fa751dbd6dc4e4cd8e32d9fc849aa4.ctex
+[  29% ] savepack | Almacenando Archivo: res://assets/enemies/enemy_2.png.import
+[  31% ] savepack | Almacenando Archivo: res://.godot/imported/icon.png-b2186b5b4a56bd57079f80a9dcb82304.ctex
+[  31% ] savepack | Almacenando Archivo: res://assets/ui/icon.png.import
+[  33% ] savepack | Almacenando Archivo: res://.godot/imported/logo.png-d34d183e6fc605a54aaa32000f044bbc.ctex
+[  33% ] savepack | Almacenando Archivo: res://assets/ui/logo.png.import
+[  35% ] savepack | Almacenando Archivo: res://.godot/imported/background_0.png-2ec4607e7e9cb7e6b9cbd5608612927f.ctex
+[  35% ] savepack | Almacenando Archivo: res://assets/world/background_0.png.import
+[  38% ] savepack | Almacenando Archivo: res://.godot/imported/background_1.png-1c1e307303b20809e10bc4abbb2febaa.ctex
+[  38% ] savepack | Almacenando Archivo: res://assets/world/background_1.png.import
+[  40% ] savepack | Almacenando Archivo: res://.godot/imported/background_2.png-6235728f8e49fe20347e6a95c3cec552.ctex
+[  40% ] savepack | Almacenando Archivo: res://assets/world/background_2.png.import
+[  42% ] savepack | Almacenando Archivo: res://.godot/imported/lava.png-36d07fdc9847e91b93e22442fdcda7e4.ctex
+[  42% ] savepack | Almacenando Archivo: res://assets/world/lava.png.import
+[  45% ] savepack | Almacenando Archivo: res://.godot/imported/midground_0.png-465912e29aaefb245ca8c877d56e6f09.ctex
+[  45% ] savepack | Almacenando Archivo: res://assets/world/midground_0.png.import
+[  47% ] savepack | Almacenando Archivo: res://.godot/imported/midground_1.png-1c868266396b92af2ba8b18e372f1e8e.ctex
+[  47% ] savepack | Almacenando Archivo: res://assets/world/midground_1.png.import
+[  50% ] savepack | Almacenando Archivo: res://.godot/imported/midground_2.png-ab0190f8add592797b2988816aad354a.ctex
+[  50% ] savepack | Almacenando Archivo: res://assets/world/midground_2.png.import
+[  52% ] savepack | Almacenando Archivo: res://.godot/imported/props.png-c899afbee582af749572b69239c1e051.ctex
+[  52% ] savepack | Almacenando Archivo: res://assets/world/props.png.import
+[  54% ] savepack | Almacenando Archivo: res://.godot/imported/tile_0.png-10cdd09d012fb4b78b2ef8a7ccada60b.ctex
+[  54% ] savepack | Almacenando Archivo: res://assets/world/tile_0.png.import
+[  57% ] savepack | Almacenando Archivo: res://.godot/imported/tile_1.png-2523b1686c2d76f735b7f541e3378ea4.ctex
+[  57% ] savepack | Almacenando Archivo: res://assets/world/tile_1.png.import
+[  59% ] savepack | Almacenando Archivo: res://.godot/imported/tile_2.png-7ed5c277d894b9b51dc4ee43638f2066.ctex
+[  59% ] savepack | Almacenando Archivo: res://assets/world/tile_2.png.import
+[  61% ] savepack | Almacenando Archivo: res://scripts/components/enemy.gdc
+[  64% ] savepack | Almacenando Archivo: res://scripts/components/crate.gdc
+[  66% ] savepack | Almacenando Archivo: res://scripts/components/effects.gdc
+[  68% ] savepack | Almacenando Archivo: res://levels/levels.gdc
+[  70% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn
+[  72% ] savepack | Almacenando Archivo: res://scripts/components/boss.gdc
+[  75% ] savepack | Almacenando Archivo: res://scripts/main.gdc
+[  77% ] savepack | Almacenando Archivo: res://scripts/hero.gdc
+[  79% ] savepack | Almacenando Archivo: res://scripts/systems/progress.gdc
+[  82% ] savepack | Almacenando Archivo: res://scripts/systems/interface.gdc
+[  84% ] savepack | Almacenando Archivo: res://scripts/systems/background.gdc
+[  87% ] savepack | Almacenando Archivo: res://scripts/systems/audio.gdc
+[  89% ] savepack | Almacenando Archivo: res://scripts/systems/art.gdc
+[  91% ] savepack | Almacenando Archivo: res://scripts/components/platform.gdc
+[  94% ] savepack | Almacenando Archivo: res://scripts/components/lava.gdc
+[  96% ] savepack | Almacenando Archivo: res://assets/ART_LICENSE.txt
+[  96% ] savepack | Almacenando Archivo: res://scripts/components/enemy.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/components/crate.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/components/effects.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://levels/levels.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scenes/main.tscn.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/components/boss.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/main.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/hero.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/systems/progress.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/systems/interface.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/systems/background.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/systems/audio.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/systems/art.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/components/platform.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://scripts/components/lava.gd.remap
+[  96% ] savepack | Almacenando Archivo: res://.godot/global_script_class_cache.cfg
+[  96% ] savepack | Almacenando Archivo: res://assets/ui/icon.png
+[  96% ] savepack | Almacenando Archivo: res://.godot/uid_cache.bin
+[  96% ] savepack | Almacenando Archivo: res://project.binary
+[ DONE ] savepack
+

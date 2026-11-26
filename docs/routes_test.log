@@ -1,0 +1,21 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS ROUTE: hero=0 stage=0 frames=1027 hearts=3
+PASS ROUTE: hero=0 stage=1 frames=1055 hearts=2
+ROUTE STATUS 0/2 x=(5914.137, 335.9332) stars=3 hearts=2 boss=1
+PASS ROUTE: hero=0 stage=2 frames=1956 hearts=2
+PASS ROUTE: hero=1 stage=0 frames=1347 hearts=2
+PASS ROUTE: hero=1 stage=1 frames=1260 hearts=3
+ROUTE STATUS 1/2 x=(5927.402, 313.7434) stars=3 hearts=2 boss=2
+PASS ROUTE: hero=1 stage=2 frames=2027 hearts=2
+PASS ROUTE: hero=2 stage=0 frames=1353 hearts=3
+PASS ROUTE: hero=2 stage=1 frames=1311 hearts=4
+ROUTE STATUS 2/2 x=(5926.563, 415.7638) stars=3 hearts=3 boss=3
+PASS ROUTE: hero=2 stage=2 frames=2311 hearts=3
+PASS ROUTE: hero=3 stage=0 frames=1084 hearts=3
+PASS ROUTE: hero=3 stage=1 frames=1194 hearts=3
+ROUTE STATUS 3/2 x=(5920.996, 334.5718) stars=3 hearts=2 boss=1
+PASS ROUTE: hero=3 stage=2 frames=1969 hearts=2
+ROUTES: 12/12 completed with physical movement; no test teleport, healing or added invulnerability

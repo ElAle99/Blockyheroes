@@ -1,0 +1,14 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 581.83 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3050 Laptop GPU
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS FULL MUSIC: Canción completa y bucle natural: menu
+PASS FULL MUSIC: Decodificación continua sin clipping en bus Music: menu
+PASS FULL MUSIC: Canción completa y bucle natural: forest
+PASS FULL MUSIC: Decodificación continua sin clipping en bus Music: forest
+PASS FULL MUSIC: Canción completa y bucle natural: factory
+PASS FULL MUSIC: Decodificación continua sin clipping en bus Music: factory
+PASS FULL MUSIC: Canción completa y bucle natural: castle
+PASS FULL MUSIC: Decodificación continua sin clipping en bus Music: castle
+FULL MUSIC: 8 verificaciones aprobadas

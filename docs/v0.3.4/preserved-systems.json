@@ -1,0 +1,32 @@
+[
+  {
+    "file": "scripts/hero.gd",
+    "unchanged_from_0.3.2": true,
+    "sha256": "cdf77904b7f1b955396b744c6d27de5a8e605689f45d8291bce8fb82bf90c6e2"
+  },
+  {
+    "file": "scripts/abilities/power_controller.gd",
+    "unchanged_from_0.3.2": true,
+    "sha256": "c8ad5a97f4540cf48fedec897f19f41037088379cddb4c2b2701d9e144c2d1ab"
+  },
+  {
+    "file": "scripts/systems/music_manager.gd",
+    "unchanged_from_0.3.2": true,
+    "sha256": "48053471c660a3c723a741085b4cafbd554a32c4518a82b71f9dd350d357eddf"
+  },
+  {
+    "file": "scripts/systems/audio.gd",
+    "unchanged_from_0.3.2": true,
+    "sha256": "998ace4fb0f697658ae759b3457e922f709a6567fc9faa106105c1679c6a6bb1"
+  },
+  {
+    "file": "default_bus_layout.tres",
+    "unchanged_from_0.3.2": true,
+    "sha256": "7efa4ddfff1fc0f44ac91b23ccf58446e9d8e5d2ee4d8d9d4b87cf5cee3aac2c"
+  },
+  {
+    "file": "scripts/components/boss.gd",
+    "unchanged_from_0.3.2": true,
+    "sha256": "31c40a4f0055b0365bd258bdcaa611d6326a06c64c7ac67bc322b4476f42451f"
+  }
+]

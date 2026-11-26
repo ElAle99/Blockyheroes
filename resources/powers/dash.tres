@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/abilities/power_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "dash"
+title = "Superimpulso"
+duration = 1.1
+magnitude = 960.0
+color = Color(0.35, 0.88, 1, 1)
+description = "Q: corre a gran velocidad y rompe barreras azules."

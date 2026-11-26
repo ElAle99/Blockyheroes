@@ -1,0 +1,39 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 581.83 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 3050 Laptop GPU
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1249
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1250
+PASS AUDIO GRAPHICS: Control visible sin solapamiento MusicVolume
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1251
+PASS AUDIO GRAPHICS: Control visible sin solapamiento SFXVolume
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @CheckButton@1252
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @CheckButton@1253
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1254
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Button@1255
+PASS AUDIO GRAPHICS: Resolución de opciones de audio
+PASS AUDIO GRAPHICS: Captura de opciones de audio
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1259
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1260
+PASS AUDIO GRAPHICS: Control visible sin solapamiento MusicVolume
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1261
+PASS AUDIO GRAPHICS: Control visible sin solapamiento SFXVolume
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @CheckButton@1262
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @CheckButton@1263
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1264
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Button@1265
+PASS AUDIO GRAPHICS: Resolución de opciones de audio
+PASS AUDIO GRAPHICS: Captura de opciones de audio
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1269
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1270
+PASS AUDIO GRAPHICS: Control visible sin solapamiento MusicVolume
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1271
+PASS AUDIO GRAPHICS: Control visible sin solapamiento SFXVolume
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @CheckButton@1272
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @CheckButton@1273
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Label@1274
+PASS AUDIO GRAPHICS: Control visible sin solapamiento @Button@1275
+PASS AUDIO GRAPHICS: Resolución de opciones de audio
+PASS AUDIO GRAPHICS: Captura de opciones de audio
+AUDIO GRAPHICS: 33 verificaciones aprobadas

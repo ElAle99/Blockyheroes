@@ -1,0 +1,115 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+TextServer: Added interface "Dummy"
+TextServer: Added interface "ICU / HarfBuzz / Graphite (Built-in)"
+Using "default" pen tablet driver...
+
+TextServer: Primary interface set to: "ICU / HarfBuzz / Graphite (Built-in)".
+CORE API HASH: 2004498165
+EDITOR API HASH: 1696660745
+Loading resource: res://tools/smoke_test.gd remapped: res://tools/smoke_test.gd
+Completed load for: 'res://tools/smoke_test.gd' remapped 'res://tools/smoke_test.gd' at thread -1
+SceneTreeFTI: traversal method DEFAULT
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+Loaded builtin CA certificates
+Loading resource: res://scenes/main.tscn remapped: res://scenes/main.tscn
+Loading resource: res://scripts/main.gd remapped: res://scripts/main.gd
+Completed load for: 'res://scripts/main.gd' remapped 'res://scripts/main.gd' at thread -1
+Completed load for: 'res://scenes/main.tscn' remapped 'res://scenes/main.tscn' at thread -1
+Loading resource: res://assets/audio/music.wav remapped: res://assets/audio/music.wav
+Loading resource: res://.godot/imported/music.wav-2937b162566447d772a8d6d8478cb5b0.sample remapped: res://.godot/imported/music.wav-2937b162566447d772a8d6d8478cb5b0.sample
+Completed load for: 'res://assets/audio/music.wav' remapped 'res://assets/audio/music.wav' at thread -1
+Loading resource: res://assets/ui/logo.png remapped: res://assets/ui/logo.png
+Loading resource: res://.godot/imported/logo.png-d34d183e6fc605a54aaa32000f044bbc.ctex remapped: res://.godot/imported/logo.png-d34d183e6fc605a54aaa32000f044bbc.ctex
+Completed load for: 'res://assets/ui/logo.png' remapped 'res://assets/ui/logo.png' at thread -1
+Loading resource: res://assets/characters/niko.png remapped: res://assets/characters/niko.png
+Loading resource: res://.godot/imported/niko.png-9e8629cf2cd30821fb22bde29acd6901.ctex remapped: res://.godot/imported/niko.png-9e8629cf2cd30821fb22bde29acd6901.ctex
+Completed load for: 'res://assets/characters/niko.png' remapped 'res://assets/characters/niko.png' at thread -1
+Loading resource: res://assets/characters/luma.png remapped: res://assets/characters/luma.png
+Loading resource: res://.godot/imported/luma.png-8113c06645e9a7825a100cea408bf483.ctex remapped: res://.godot/imported/luma.png-8113c06645e9a7825a100cea408bf483.ctex
+Completed load for: 'res://assets/characters/luma.png' remapped 'res://assets/characters/luma.png' at thread -1
+Loading resource: res://assets/characters/bloop.png remapped: res://assets/characters/bloop.png
+Loading resource: res://.godot/imported/bloop.png-ef433a4f43dabd37730339d7db977880.ctex remapped: res://.godot/imported/bloop.png-ef433a4f43dabd37730339d7db977880.ctex
+Completed load for: 'res://assets/characters/bloop.png' remapped 'res://assets/characters/bloop.png' at thread -1
+Loading resource: res://assets/characters/trix.png remapped: res://assets/characters/trix.png
+Loading resource: res://.godot/imported/trix.png-f5b1fac51d03c22c4c2a1911d66c143c.ctex remapped: res://.godot/imported/trix.png-f5b1fac51d03c22c4c2a1911d66c143c.ctex
+Completed load for: 'res://assets/characters/trix.png' remapped 'res://assets/characters/trix.png' at thread -1
+Loading resource: res://assets/world/background_0.png remapped: res://assets/world/background_0.png
+Loading resource: res://.godot/imported/background_0.png-2ec4607e7e9cb7e6b9cbd5608612927f.ctex remapped: res://.godot/imported/background_0.png-2ec4607e7e9cb7e6b9cbd5608612927f.ctex
+Completed load for: 'res://assets/world/background_0.png' remapped 'res://assets/world/background_0.png' at thread -1
+Loading resource: res://assets/world/midground_0.png remapped: res://assets/world/midground_0.png
+Loading resource: res://.godot/imported/midground_0.png-465912e29aaefb245ca8c877d56e6f09.ctex remapped: res://.godot/imported/midground_0.png-465912e29aaefb245ca8c877d56e6f09.ctex
+Completed load for: 'res://assets/world/midground_0.png' remapped 'res://assets/world/midground_0.png' at thread -1
+PASS: Menú inicial
+Loading resource: res://assets/enemies/enemy_0.png remapped: res://assets/enemies/enemy_0.png
+Loading resource: res://.godot/imported/enemy_0.png-1dde6dfca17ba56288236f0724f79e43.ctex remapped: res://.godot/imported/enemy_0.png-1dde6dfca17ba56288236f0724f79e43.ctex
+Completed load for: 'res://assets/enemies/enemy_0.png' remapped 'res://assets/enemies/enemy_0.png' at thread -1
+Loading resource: res://assets/world/tile_0.png remapped: res://assets/world/tile_0.png
+Loading resource: res://.godot/imported/tile_0.png-10cdd09d012fb4b78b2ef8a7ccada60b.ctex remapped: res://.godot/imported/tile_0.png-10cdd09d012fb4b78b2ef8a7ccada60b.ctex
+Completed load for: 'res://assets/world/tile_0.png' remapped 'res://assets/world/tile_0.png' at thread -1
+Loading resource: res://assets/world/props.png remapped: res://assets/world/props.png
+Loading resource: res://.godot/imported/props.png-c899afbee582af749572b69239c1e051.ctex remapped: res://.godot/imported/props.png-c899afbee582af749572b69239c1e051.ctex
+Completed load for: 'res://assets/world/props.png' remapped 'res://assets/world/props.png' at thread -1
+PASS: Selección de héroe 0
+PASS: Primer salto
+PASS: Doble salto
+PASS: Tercer salto bloqueado
+PASS: Selección de héroe 1
+PASS: Primer salto
+PASS: Doble salto
+PASS: Tercer salto bloqueado
+PASS: Selección de héroe 2
+PASS: Primer salto
+PASS: Doble salto
+PASS: Tercer salto bloqueado
+PASS: Selección de héroe 3
+PASS: Primer salto
+PASS: Doble salto
+PASS: Tercer salto bloqueado
+PASS: Tres estrellas en nivel 0
+PASS: Peligros y plataforma móvil
+PASS: Recolección
+PASS: Daño
+PASS: Invulnerabilidad temporal
+PASS: Meta y resultados
+Loading resource: res://assets/enemies/enemy_1.png remapped: res://assets/enemies/enemy_1.png
+Loading resource: res://.godot/imported/enemy_1.png-060734278f9c66acdedce7c599a2ffbd.ctex remapped: res://.godot/imported/enemy_1.png-060734278f9c66acdedce7c599a2ffbd.ctex
+Completed load for: 'res://assets/enemies/enemy_1.png' remapped 'res://assets/enemies/enemy_1.png' at thread -1
+Loading resource: res://assets/world/tile_1.png remapped: res://assets/world/tile_1.png
+Loading resource: res://.godot/imported/tile_1.png-2523b1686c2d76f735b7f541e3378ea4.ctex remapped: res://.godot/imported/tile_1.png-2523b1686c2d76f735b7f541e3378ea4.ctex
+Completed load for: 'res://assets/world/tile_1.png' remapped 'res://assets/world/tile_1.png' at thread -1
+Loading resource: res://assets/world/background_1.png remapped: res://assets/world/background_1.png
+Loading resource: res://.godot/imported/background_1.png-1c1e307303b20809e10bc4abbb2febaa.ctex remapped: res://.godot/imported/background_1.png-1c1e307303b20809e10bc4abbb2febaa.ctex
+Completed load for: 'res://assets/world/background_1.png' remapped 'res://assets/world/background_1.png' at thread -1
+Loading resource: res://assets/world/midground_1.png remapped: res://assets/world/midground_1.png
+Loading resource: res://.godot/imported/midground_1.png-1c868266396b92af2ba8b18e372f1e8e.ctex remapped: res://.godot/imported/midground_1.png-1c868266396b92af2ba8b18e372f1e8e.ctex
+Completed load for: 'res://assets/world/midground_1.png' remapped 'res://assets/world/midground_1.png' at thread -1
+PASS: Tres estrellas en nivel 1
+PASS: Peligros y plataforma móvil
+PASS: Recolección
+PASS: Daño
+PASS: Invulnerabilidad temporal
+PASS: Meta y resultados
+Loading resource: res://assets/enemies/enemy_2.png remapped: res://assets/enemies/enemy_2.png
+Loading resource: res://.godot/imported/enemy_2.png-01fa751dbd6dc4e4cd8e32d9fc849aa4.ctex remapped: res://.godot/imported/enemy_2.png-01fa751dbd6dc4e4cd8e32d9fc849aa4.ctex
+Completed load for: 'res://assets/enemies/enemy_2.png' remapped 'res://assets/enemies/enemy_2.png' at thread -1
+Loading resource: res://assets/world/lava.png remapped: res://assets/world/lava.png
+Loading resource: res://.godot/imported/lava.png-36d07fdc9847e91b93e22442fdcda7e4.ctex remapped: res://.godot/imported/lava.png-36d07fdc9847e91b93e22442fdcda7e4.ctex
+Completed load for: 'res://assets/world/lava.png' remapped 'res://assets/world/lava.png' at thread -1
+Loading resource: res://assets/world/tile_2.png remapped: res://assets/world/tile_2.png
+Loading resource: res://.godot/imported/tile_2.png-7ed5c277d894b9b51dc4ee43638f2066.ctex remapped: res://.godot/imported/tile_2.png-7ed5c277d894b9b51dc4ee43638f2066.ctex
+Completed load for: 'res://assets/world/tile_2.png' remapped 'res://assets/world/tile_2.png' at thread -1
+Loading resource: res://assets/world/background_2.png remapped: res://assets/world/background_2.png
+Loading resource: res://.godot/imported/background_2.png-6235728f8e49fe20347e6a95c3cec552.ctex remapped: res://.godot/imported/background_2.png-6235728f8e49fe20347e6a95c3cec552.ctex
+Completed load for: 'res://assets/world/background_2.png' remapped 'res://assets/world/background_2.png' at thread -1
+Loading resource: res://assets/world/midground_2.png remapped: res://assets/world/midground_2.png
+Loading resource: res://.godot/imported/midground_2.png-ab0190f8add592797b2988816aad354a.ctex remapped: res://.godot/imported/midground_2.png-ab0190f8add592797b2988816aad354a.ctex
+Completed load for: 'res://assets/world/midground_2.png' remapped 'res://assets/world/midground_2.png' at thread -1
+PASS: Tres estrellas en nivel 2
+PASS: Peligros y plataforma móvil
+PASS: Recolección
+PASS: Daño
+PASS: Invulnerabilidad temporal
+PASS: Meta y resultados
+PASS: Derrota por tiempo
+SMOKE TEST COMPLETADO

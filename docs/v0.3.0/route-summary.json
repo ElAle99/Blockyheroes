@@ -1,0 +1,119 @@
+{
+  "version": "0.3.0",
+  "checks": 377,
+  "suites": {
+    "smoke_test": 36,
+    "systems_test": 124,
+    "ui_test": 77,
+    "powers_test": 61,
+    "adventure_test": 25,
+    "movement_test": 25,
+    "progress_v03_test": 6,
+    "graphical_test": 10,
+    "graphical_powers": 13
+  },
+  "physical_routes": [
+    {
+      "hero": 0,
+      "stage": 0,
+      "seconds": 360.2,
+      "checkpoint_retries": 3,
+      "powers_used": 2,
+      "hearts_remaining": 3
+    },
+    {
+      "hero": 0,
+      "stage": 1,
+      "seconds": 335.8,
+      "checkpoint_retries": 1,
+      "powers_used": 1,
+      "hearts_remaining": 3
+    },
+    {
+      "hero": 0,
+      "stage": 2,
+      "seconds": 362.5,
+      "checkpoint_retries": 1,
+      "powers_used": 4,
+      "hearts_remaining": 1
+    },
+    {
+      "hero": 1,
+      "stage": 0,
+      "seconds": 419.8,
+      "checkpoint_retries": 4,
+      "powers_used": 2,
+      "hearts_remaining": 1
+    },
+    {
+      "hero": 1,
+      "stage": 1,
+      "seconds": 416.4,
+      "checkpoint_retries": 1,
+      "powers_used": 1,
+      "hearts_remaining": 3
+    },
+    {
+      "hero": 1,
+      "stage": 2,
+      "seconds": 429.2,
+      "checkpoint_retries": 1,
+      "powers_used": 4,
+      "hearts_remaining": 2
+    },
+    {
+      "hero": 2,
+      "stage": 0,
+      "seconds": 433.9,
+      "checkpoint_retries": 3,
+      "powers_used": 2,
+      "hearts_remaining": 4
+    },
+    {
+      "hero": 2,
+      "stage": 1,
+      "seconds": 412.0,
+      "checkpoint_retries": 0,
+      "powers_used": 1,
+      "hearts_remaining": 2
+    },
+    {
+      "hero": 2,
+      "stage": 2,
+      "seconds": 444.5,
+      "checkpoint_retries": 0,
+      "powers_used": 4,
+      "hearts_remaining": 2
+    },
+    {
+      "hero": 3,
+      "stage": 0,
+      "seconds": 396.4,
+      "checkpoint_retries": 3,
+      "powers_used": 2,
+      "hearts_remaining": 1
+    },
+    {
+      "hero": 3,
+      "stage": 1,
+      "seconds": 433.8,
+      "checkpoint_retries": 1,
+      "powers_used": 1,
+      "hearts_remaining": 1
+    },
+    {
+      "hero": 3,
+      "stage": 2,
+      "seconds": 416.1,
+      "checkpoint_retries": 1,
+      "powers_used": 4,
+      "hearts_remaining": 1
+    }
+  ],
+  "timing_seconds": [
+    335.8,
+    444.5
+  ],
+  "uses_normal_checkpoint_retries": true,
+  "human_fun_playtest_performed": false
+}

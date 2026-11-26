@@ -1,0 +1,10 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/abilities/power_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "shield"
+title = "Escudo mágico"
+duration = 10.0
+magnitude = 3.0
+color = Color(0.7, 0.67, 1, 1)
+description = "Q: protege de tres impactos durante diez segundos."

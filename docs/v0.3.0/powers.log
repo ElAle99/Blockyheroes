@@ -1,0 +1,61 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS POWER: No hay poderes permanentes iniciales
+PASS POWER: Adquirir dash
+PASS POWER: Inventario no reemplaza sin permiso
+PASS POWER: Activar dash
+PASS POWER: Cooldown impide repetir dash
+PASS POWER: Agotamiento temporal dash
+PASS POWER: Adquirir shield
+PASS POWER: Inventario no reemplaza sin permiso
+PASS POWER: Activar shield
+PASS POWER: Cooldown impide repetir shield
+PASS POWER: Agotamiento temporal shield
+PASS POWER: Adquirir bounce
+PASS POWER: Inventario no reemplaza sin permiso
+PASS POWER: Activar bounce
+PASS POWER: Cooldown impide repetir bounce
+PASS POWER: Agotamiento temporal bounce
+PASS POWER: Adquirir strike
+PASS POWER: Inventario no reemplaza sin permiso
+PASS POWER: Activar strike
+PASS POWER: Cooldown impide repetir strike
+PASS POWER: Agotamiento temporal strike
+PASS POWER: Adquirir glide
+PASS POWER: Inventario no reemplaza sin permiso
+PASS POWER: Activar glide
+PASS POWER: Cooldown impide repetir glide
+PASS POWER: Agotamiento temporal glide
+PASS POWER: Impulso energético bloqueado sin energía
+PASS POWER: Cinco fragmentos habilitan y consumen impulso
+PASS POWER: Escudo absorbe impacto 0
+PASS POWER: Escudo absorbe impacto 1
+PASS POWER: Escudo absorbe impacto 2
+PASS POWER: Escudo se rompe tras tres cargas
+PASS POWER: El escudo no protege del vacío
+PASS POWER: Impulso rompe barrera con física: héroe 0
+PASS POWER: Golpe abre acero: héroe 0
+PASS POWER: Planeo y corriente abren sello: héroe 0
+PASS POWER: Superrebote real: héroe 0
+PASS POWER: Superrebote alcanza estrella elevada con física: héroe 0
+PASS POWER: Impulso rompe barrera con física: héroe 1
+PASS POWER: Golpe abre acero: héroe 1
+PASS POWER: Planeo y corriente abren sello: héroe 1
+PASS POWER: Superrebote real: héroe 1
+PASS POWER: Superrebote alcanza estrella elevada con física: héroe 1
+PASS POWER: Impulso rompe barrera con física: héroe 2
+PASS POWER: Golpe abre acero: héroe 2
+PASS POWER: Planeo y corriente abren sello: héroe 2
+PASS POWER: Superrebote real: héroe 2
+PASS POWER: Superrebote alcanza estrella elevada con física: héroe 2
+PASS POWER: Impulso rompe barrera con física: héroe 3
+PASS POWER: Golpe abre acero: héroe 3
+PASS POWER: Planeo y corriente abren sello: héroe 3
+PASS POWER: Superrebote real: héroe 3
+PASS POWER: Superrebote alcanza estrella elevada con física: héroe 3
+PASS POWER: Adquisición mediante Area2D al caminar
+PASS POWER: Checkpoint restaura inventario y dispensadores
+PASS POWER: Reanudar tras derrota desde checkpoint
+POWERS: 56 verificaciones aprobadas

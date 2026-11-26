@@ -1,0 +1,41 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS: Menú inicial
+PASS: Selección de héroe 0
+PASS: Primer salto
+PASS: Doble salto
+PASS: Tercer salto bloqueado
+PASS: Selección de héroe 1
+PASS: Primer salto
+PASS: Doble salto
+PASS: Tercer salto bloqueado
+PASS: Selección de héroe 2
+PASS: Primer salto
+PASS: Doble salto
+PASS: Tercer salto bloqueado
+PASS: Selección de héroe 3
+PASS: Primer salto
+PASS: Doble salto
+PASS: Tercer salto bloqueado
+PASS: Tres estrellas en nivel 0
+PASS: Peligros y plataforma móvil
+PASS: Recolección
+PASS: Daño
+PASS: Invulnerabilidad temporal
+PASS: Meta y transición
+PASS: Tres estrellas en nivel 1
+PASS: Peligros y plataforma móvil
+PASS: Recolección
+PASS: Daño
+PASS: Invulnerabilidad temporal
+PASS: Meta y transición
+PASS: Tres estrellas en nivel 2
+PASS: Peligros y plataforma móvil
+PASS: Recolección
+PASS: Daño
+PASS: Invulnerabilidad temporal
+PASS: Meta y transición
+PASS: Derrota por tiempo
+SMOKE TEST COMPLETADO

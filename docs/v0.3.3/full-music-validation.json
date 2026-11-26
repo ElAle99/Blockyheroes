@@ -1,0 +1,34 @@
+[
+  {
+    "captured_frames": 2647552,
+    "natural_loop": true,
+    "peak": 0.100945733487606,
+    "rms": 0.0180807780784095,
+    "seconds": 54.8571434020996,
+    "track": "menu"
+  },
+  {
+    "captured_frames": 2408448,
+    "natural_loop": true,
+    "peak": 0.0971147567033768,
+    "rms": 0.0163237045678144,
+    "seconds": 49.8701362609863,
+    "track": "forest"
+  },
+  {
+    "captured_frames": 2505216,
+    "natural_loop": true,
+    "peak": 0.0962072387337685,
+    "rms": 0.0187238958191903,
+    "seconds": 51.8918838500977,
+    "track": "factory"
+  },
+  {
+    "captured_frames": 2318336,
+    "natural_loop": true,
+    "peak": 0.102362014353275,
+    "rms": 0.0212151925317797,
+    "seconds": 48.0,
+    "track": "castle"
+  }
+]

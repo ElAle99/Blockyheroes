@@ -1,0 +1,6 @@
+.godot/
+build/
+backups/
+.tools/
+.runtime/
+dist/

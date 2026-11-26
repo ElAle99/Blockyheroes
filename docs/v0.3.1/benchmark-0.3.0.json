@@ -1,0 +1,9 @@
+{
+  "mean_ms": 2.49790416666667,
+  "p95_ms": 4.662,
+  "rendered_objects": 293,
+  "samples": 240,
+  "scope": "Static first forest screen, unlocked FPS, single local GPU; not a full-level performance guarantee.",
+  "tag": "0.3.0",
+  "window": "(1920, 1080)"
+}

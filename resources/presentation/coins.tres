@@ -1,0 +1,10 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/presentation/coin_config.gd" id="1"]
+[resource]
+script = ExtResource("1")
+spacing = 52.0
+jump_height = 92.0
+ground_clearance = 65.0
+visible_size = 40.0
+platform_every = 2
+max_coins = 500

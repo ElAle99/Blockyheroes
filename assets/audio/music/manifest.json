@@ -1,0 +1,34 @@
+[
+  {
+    "id": "menu",
+    "ogg": "01_Menu_Aventura_Brillante.ogg",
+    "midi": "01_Menu_Aventura_Brillante.mid",
+    "duration_sec": 54.857142857142854,
+    "tempo_bpm": 140,
+    "loop": true
+  },
+  {
+    "id": "forest",
+    "ogg": "02_Bosque_Saltarin_Salta_y_Brilla.ogg",
+    "midi": "02_Bosque_Saltarin_Salta_y_Brilla.mid",
+    "duration_sec": 49.87013605442177,
+    "tempo_bpm": 154,
+    "loop": true
+  },
+  {
+    "id": "factory",
+    "ogg": "03_Fabrica_de_Trampas_Engranajes.ogg",
+    "midi": "03_Fabrica_de_Trampas_Engranajes.mid",
+    "duration_sec": 51.8918820861678,
+    "tempo_bpm": 148,
+    "loop": true
+  },
+  {
+    "id": "castle",
+    "ogg": "04_Castillo_del_Caos_Batalla_Final.ogg",
+    "midi": "04_Castillo_del_Caos_Batalla_Final.mid",
+    "duration_sec": 48.0,
+    "tempo_bpm": 160,
+    "loop": true
+  }
+]

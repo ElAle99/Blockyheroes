@@ -1,0 +1,10 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/abilities/power_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "bounce"
+title = "Superrebote"
+duration = 8.0
+magnitude = 960.0
+color = Color(0.6, 1, 0.42, 1)
+description = "Q y Espacio: alcanza las terrazas más altas."

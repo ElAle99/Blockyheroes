@@ -1,0 +1,323 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS POLISH: Posición de moneda segura 0/1
+PASS POLISH: Posición de moneda segura 0/2
+PASS POLISH: Posición de moneda segura 0/3
+PASS POLISH: Posición de moneda segura 0/4
+PASS POLISH: Posición de moneda segura 0/5
+PASS POLISH: Posición de moneda segura 0/6
+PASS POLISH: Posición de moneda segura 0/7
+PASS POLISH: Posición de moneda segura 0/8
+PASS POLISH: Posición de moneda segura 0/9
+PASS POLISH: Posición de moneda segura 0/10
+PASS POLISH: Posición de moneda segura 0/11
+PASS POLISH: Posición de moneda segura 0/12
+PASS POLISH: Posición de moneda segura 0/13
+PASS POLISH: Posición de moneda segura 0/14
+PASS POLISH: Posición de moneda segura 0/15
+PASS POLISH: Posición de moneda segura 0/16
+PASS POLISH: Posición de moneda segura 0/17
+PASS POLISH: Posición de moneda segura 0/18
+PASS POLISH: Posición de moneda segura 0/19
+PASS POLISH: Posición de moneda segura 0/20
+PASS POLISH: Posición de moneda segura 0/21
+PASS POLISH: Posición de moneda segura 0/22
+PASS POLISH: Posición de moneda segura 0/23
+PASS POLISH: Posición de moneda segura 0/24
+PASS POLISH: Posición de moneda segura 0/25
+PASS POLISH: Posición de moneda segura 0/26
+PASS POLISH: Posición de moneda segura 0/27
+PASS POLISH: Posición de moneda segura 0/28
+PASS POLISH: Posición de moneda segura 0/29
+PASS POLISH: Posición de moneda segura 0/30
+PASS POLISH: Posición de moneda segura 0/31
+PASS POLISH: Posición de moneda segura 0/32
+PASS POLISH: Posición de moneda segura 0/33
+PASS POLISH: Posición de moneda segura 0/34
+PASS POLISH: Posición de moneda segura 0/35
+PASS POLISH: Posición de moneda segura 0/36
+PASS POLISH: Posición de moneda segura 0/37
+PASS POLISH: Posición de moneda segura 0/38
+PASS POLISH: Posición de moneda segura 0/39
+PASS POLISH: Posición de moneda segura 0/40
+PASS POLISH: Posición de moneda segura 0/41
+PASS POLISH: Posición de moneda segura 0/42
+PASS POLISH: Posición de moneda segura 0/43
+PASS POLISH: Posición de moneda segura 0/44
+PASS POLISH: Posición de moneda segura 0/45
+PASS POLISH: Posición de moneda segura 0/46
+PASS POLISH: Posición de moneda segura 0/47
+PASS POLISH: Posición de moneda segura 0/48
+PASS POLISH: Posición de moneda segura 0/49
+PASS POLISH: Posición de moneda segura 0/50
+PASS POLISH: Posición de moneda segura 0/51
+PASS POLISH: Posición de moneda segura 0/52
+PASS POLISH: Posición de moneda segura 0/53
+PASS POLISH: Posición de moneda segura 0/54
+PASS POLISH: Posición de moneda segura 0/55
+PASS POLISH: Posición de moneda segura 0/56
+PASS POLISH: Posición de moneda segura 0/57
+PASS POLISH: Posición de moneda segura 0/58
+PASS POLISH: Posición de moneda segura 0/59
+PASS POLISH: Posición de moneda segura 0/60
+PASS POLISH: Posición de moneda segura 0/61
+PASS POLISH: Posición de moneda segura 0/62
+PASS POLISH: Posición de moneda segura 0/63
+PASS POLISH: Posición de moneda segura 0/64
+PASS POLISH: Posición de moneda segura 0/65
+PASS POLISH: Posición de moneda segura 0/66
+PASS POLISH: Posición de moneda segura 0/67
+PASS POLISH: Posición de moneda segura 0/68
+PASS POLISH: Posición de moneda segura 0/69
+PASS POLISH: Posición de moneda segura 0/70
+PASS POLISH: Posición de moneda segura 0/71
+PASS POLISH: Posición de moneda segura 0/72
+PASS POLISH: Posición de moneda segura 0/73
+PASS POLISH: Posición de moneda segura 0/74
+PASS POLISH: Posición de moneda segura 0/75
+PASS POLISH: Posición de moneda segura 0/76
+PASS POLISH: Posición de moneda segura 0/77
+PASS POLISH: Posición de moneda segura 0/78
+PASS POLISH: Posición de moneda segura 0/79
+PASS POLISH: Posición de moneda segura 0/80
+PASS POLISH: Posición de moneda segura 0/81
+PASS POLISH: Posición de moneda segura 0/82
+PASS POLISH: Posición de moneda segura 0/83
+PASS POLISH: Cantidad acotada de monedas, nivel 0
+PASS POLISH: Arcos, grupos, guías y plataformas móviles
+PASS POLISH: Monedas separadas de las tres estrellas
+PASS POLISH: HUD dentro de 112 píxeles
+PASS POLISH: Sin mensaje permanente de controles
+PASS POLISH: Recogida física y animación de absorción
+PASS POLISH: Recoger moneda no altera estrellas
+PASS POLISH: No se puede cobrar una moneda dos veces
+PASS POLISH: Checkpoint conserva monedas sin duplicarlas
+PASS POLISH: Peligro desplaza tutorial en una única tarjeta
+PASS POLISH: Mismo aviso se actualiza sin apilarse
+PASS POLISH: Tutorial contextual se activa por zona
+PASS POLISH: Tutorial no se repite cada fotograma
+PASS POLISH: Ayuda accesible sin perder la partida pausada
+PASS POLISH: Posición de moneda segura 1/1
+PASS POLISH: Posición de moneda segura 1/2
+PASS POLISH: Posición de moneda segura 1/3
+PASS POLISH: Posición de moneda segura 1/4
+PASS POLISH: Posición de moneda segura 1/5
+PASS POLISH: Posición de moneda segura 1/6
+PASS POLISH: Posición de moneda segura 1/7
+PASS POLISH: Posición de moneda segura 1/8
+PASS POLISH: Posición de moneda segura 1/9
+PASS POLISH: Posición de moneda segura 1/10
+PASS POLISH: Posición de moneda segura 1/11
+PASS POLISH: Posición de moneda segura 1/12
+PASS POLISH: Posición de moneda segura 1/13
+PASS POLISH: Posición de moneda segura 1/14
+PASS POLISH: Posición de moneda segura 1/15
+PASS POLISH: Posición de moneda segura 1/16
+PASS POLISH: Posición de moneda segura 1/17
+PASS POLISH: Posición de moneda segura 1/18
+PASS POLISH: Posición de moneda segura 1/19
+PASS POLISH: Posición de moneda segura 1/20
+PASS POLISH: Posición de moneda segura 1/21
+PASS POLISH: Posición de moneda segura 1/22
+PASS POLISH: Posición de moneda segura 1/23
+PASS POLISH: Posición de moneda segura 1/24
+PASS POLISH: Posición de moneda segura 1/25
+PASS POLISH: Posición de moneda segura 1/26
+PASS POLISH: Posición de moneda segura 1/27
+PASS POLISH: Posición de moneda segura 1/28
+PASS POLISH: Posición de moneda segura 1/29
+PASS POLISH: Posición de moneda segura 1/30
+PASS POLISH: Posición de moneda segura 1/31
+PASS POLISH: Posición de moneda segura 1/32
+PASS POLISH: Posición de moneda segura 1/33
+PASS POLISH: Posición de moneda segura 1/34
+PASS POLISH: Posición de moneda segura 1/35
+PASS POLISH: Posición de moneda segura 1/36
+PASS POLISH: Posición de moneda segura 1/37
+PASS POLISH: Posición de moneda segura 1/38
+PASS POLISH: Posición de moneda segura 1/39
+PASS POLISH: Posición de moneda segura 1/40
+PASS POLISH: Posición de moneda segura 1/41
+PASS POLISH: Posición de moneda segura 1/42
+PASS POLISH: Posición de moneda segura 1/43
+PASS POLISH: Posición de moneda segura 1/44
+PASS POLISH: Posición de moneda segura 1/45
+PASS POLISH: Posición de moneda segura 1/46
+PASS POLISH: Posición de moneda segura 1/47
+PASS POLISH: Posición de moneda segura 1/48
+PASS POLISH: Posición de moneda segura 1/49
+PASS POLISH: Posición de moneda segura 1/50
+PASS POLISH: Posición de moneda segura 1/51
+PASS POLISH: Posición de moneda segura 1/52
+PASS POLISH: Posición de moneda segura 1/53
+PASS POLISH: Posición de moneda segura 1/54
+PASS POLISH: Posición de moneda segura 1/55
+PASS POLISH: Posición de moneda segura 1/56
+PASS POLISH: Posición de moneda segura 1/57
+PASS POLISH: Posición de moneda segura 1/58
+PASS POLISH: Posición de moneda segura 1/59
+PASS POLISH: Posición de moneda segura 1/60
+PASS POLISH: Posición de moneda segura 1/61
+PASS POLISH: Posición de moneda segura 1/62
+PASS POLISH: Posición de moneda segura 1/63
+PASS POLISH: Posición de moneda segura 1/64
+PASS POLISH: Posición de moneda segura 1/65
+PASS POLISH: Posición de moneda segura 1/66
+PASS POLISH: Posición de moneda segura 1/67
+PASS POLISH: Posición de moneda segura 1/68
+PASS POLISH: Posición de moneda segura 1/69
+PASS POLISH: Posición de moneda segura 1/70
+PASS POLISH: Posición de moneda segura 1/71
+PASS POLISH: Posición de moneda segura 1/72
+PASS POLISH: Posición de moneda segura 1/73
+PASS POLISH: Posición de moneda segura 1/74
+PASS POLISH: Posición de moneda segura 1/75
+PASS POLISH: Posición de moneda segura 1/76
+PASS POLISH: Posición de moneda segura 1/77
+PASS POLISH: Posición de moneda segura 1/78
+PASS POLISH: Posición de moneda segura 1/79
+PASS POLISH: Posición de moneda segura 1/80
+PASS POLISH: Posición de moneda segura 1/81
+PASS POLISH: Posición de moneda segura 1/82
+PASS POLISH: Posición de moneda segura 1/83
+PASS POLISH: Posición de moneda segura 1/84
+PASS POLISH: Posición de moneda segura 1/85
+PASS POLISH: Posición de moneda segura 1/86
+PASS POLISH: Posición de moneda segura 1/87
+PASS POLISH: Posición de moneda segura 1/88
+PASS POLISH: Posición de moneda segura 1/89
+PASS POLISH: Posición de moneda segura 1/90
+PASS POLISH: Posición de moneda segura 1/91
+PASS POLISH: Posición de moneda segura 1/92
+PASS POLISH: Posición de moneda segura 1/93
+PASS POLISH: Posición de moneda segura 1/94
+PASS POLISH: Cantidad acotada de monedas, nivel 1
+PASS POLISH: Arcos, grupos, guías y plataformas móviles
+PASS POLISH: Monedas separadas de las tres estrellas
+PASS POLISH: HUD dentro de 112 píxeles
+PASS POLISH: Sin mensaje permanente de controles
+PASS POLISH: Recogida física y animación de absorción
+PASS POLISH: Recoger moneda no altera estrellas
+PASS POLISH: No se puede cobrar una moneda dos veces
+PASS POLISH: Checkpoint conserva monedas sin duplicarlas
+PASS POLISH: Peligro desplaza tutorial en una única tarjeta
+PASS POLISH: Mismo aviso se actualiza sin apilarse
+PASS POLISH: Tutorial contextual se activa por zona
+PASS POLISH: Tutorial no se repite cada fotograma
+PASS POLISH: Ayuda accesible sin perder la partida pausada
+PASS POLISH: Posición de moneda segura 2/1
+PASS POLISH: Posición de moneda segura 2/2
+PASS POLISH: Posición de moneda segura 2/3
+PASS POLISH: Posición de moneda segura 2/4
+PASS POLISH: Posición de moneda segura 2/5
+PASS POLISH: Posición de moneda segura 2/6
+PASS POLISH: Posición de moneda segura 2/7
+PASS POLISH: Posición de moneda segura 2/8
+PASS POLISH: Posición de moneda segura 2/9
+PASS POLISH: Posición de moneda segura 2/10
+PASS POLISH: Posición de moneda segura 2/11
+PASS POLISH: Posición de moneda segura 2/12
+PASS POLISH: Posición de moneda segura 2/13
+PASS POLISH: Posición de moneda segura 2/14
+PASS POLISH: Posición de moneda segura 2/15
+PASS POLISH: Posición de moneda segura 2/16
+PASS POLISH: Posición de moneda segura 2/17
+PASS POLISH: Posición de moneda segura 2/18
+PASS POLISH: Posición de moneda segura 2/19
+PASS POLISH: Posición de moneda segura 2/20
+PASS POLISH: Posición de moneda segura 2/21
+PASS POLISH: Posición de moneda segura 2/22
+PASS POLISH: Posición de moneda segura 2/23
+PASS POLISH: Posición de moneda segura 2/24
+PASS POLISH: Posición de moneda segura 2/25
+PASS POLISH: Posición de moneda segura 2/26
+PASS POLISH: Posición de moneda segura 2/27
+PASS POLISH: Posición de moneda segura 2/28
+PASS POLISH: Posición de moneda segura 2/29
+PASS POLISH: Posición de moneda segura 2/30
+PASS POLISH: Posición de moneda segura 2/31
+PASS POLISH: Posición de moneda segura 2/32
+PASS POLISH: Posición de moneda segura 2/33
+PASS POLISH: Posición de moneda segura 2/34
+PASS POLISH: Posición de moneda segura 2/35
+PASS POLISH: Posición de moneda segura 2/36
+PASS POLISH: Posición de moneda segura 2/37
+PASS POLISH: Posición de moneda segura 2/38
+PASS POLISH: Posición de moneda segura 2/39
+PASS POLISH: Posición de moneda segura 2/40
+PASS POLISH: Posición de moneda segura 2/41
+PASS POLISH: Posición de moneda segura 2/42
+PASS POLISH: Posición de moneda segura 2/43
+PASS POLISH: Posición de moneda segura 2/44
+PASS POLISH: Posición de moneda segura 2/45
+PASS POLISH: Posición de moneda segura 2/46
+PASS POLISH: Posición de moneda segura 2/47
+PASS POLISH: Posición de moneda segura 2/48
+PASS POLISH: Posición de moneda segura 2/49
+PASS POLISH: Posición de moneda segura 2/50
+PASS POLISH: Posición de moneda segura 2/51
+PASS POLISH: Posición de moneda segura 2/52
+PASS POLISH: Posición de moneda segura 2/53
+PASS POLISH: Posición de moneda segura 2/54
+PASS POLISH: Posición de moneda segura 2/55
+PASS POLISH: Posición de moneda segura 2/56
+PASS POLISH: Posición de moneda segura 2/57
+PASS POLISH: Posición de moneda segura 2/58
+PASS POLISH: Posición de moneda segura 2/59
+PASS POLISH: Posición de moneda segura 2/60
+PASS POLISH: Posición de moneda segura 2/61
+PASS POLISH: Posición de moneda segura 2/62
+PASS POLISH: Posición de moneda segura 2/63
+PASS POLISH: Posición de moneda segura 2/64
+PASS POLISH: Posición de moneda segura 2/65
+PASS POLISH: Posición de moneda segura 2/66
+PASS POLISH: Posición de moneda segura 2/67
+PASS POLISH: Posición de moneda segura 2/68
+PASS POLISH: Posición de moneda segura 2/69
+PASS POLISH: Posición de moneda segura 2/70
+PASS POLISH: Posición de moneda segura 2/71
+PASS POLISH: Posición de moneda segura 2/72
+PASS POLISH: Posición de moneda segura 2/73
+PASS POLISH: Posición de moneda segura 2/74
+PASS POLISH: Posición de moneda segura 2/75
+PASS POLISH: Posición de moneda segura 2/76
+PASS POLISH: Posición de moneda segura 2/77
+PASS POLISH: Posición de moneda segura 2/78
+PASS POLISH: Posición de moneda segura 2/79
+PASS POLISH: Posición de moneda segura 2/80
+PASS POLISH: Posición de moneda segura 2/81
+PASS POLISH: Posición de moneda segura 2/82
+PASS POLISH: Posición de moneda segura 2/83
+PASS POLISH: Posición de moneda segura 2/84
+PASS POLISH: Posición de moneda segura 2/85
+PASS POLISH: Posición de moneda segura 2/86
+PASS POLISH: Posición de moneda segura 2/87
+PASS POLISH: Posición de moneda segura 2/88
+PASS POLISH: Posición de moneda segura 2/89
+PASS POLISH: Posición de moneda segura 2/90
+PASS POLISH: Posición de moneda segura 2/91
+PASS POLISH: Posición de moneda segura 2/92
+PASS POLISH: Posición de moneda segura 2/93
+PASS POLISH: Posición de moneda segura 2/94
+PASS POLISH: Posición de moneda segura 2/95
+PASS POLISH: Posición de moneda segura 2/96
+PASS POLISH: Cantidad acotada de monedas, nivel 2
+PASS POLISH: Arcos, grupos, guías y plataformas móviles
+PASS POLISH: Monedas separadas de las tres estrellas
+PASS POLISH: HUD dentro de 112 píxeles
+PASS POLISH: Sin mensaje permanente de controles
+PASS POLISH: Recogida física y animación de absorción
+PASS POLISH: Recoger moneda no altera estrellas
+PASS POLISH: No se puede cobrar una moneda dos veces
+PASS POLISH: Checkpoint conserva monedas sin duplicarlas
+PASS POLISH: Peligro desplaza tutorial en una única tarjeta
+PASS POLISH: Mismo aviso se actualiza sin apilarse
+PASS POLISH: Tutorial contextual se activa por zona
+PASS POLISH: Tutorial no se repite cada fotograma
+PASS POLISH: Ayuda accesible sin perder la partida pausada
+PASS POLISH: Monedas guardadas en el resultado
+PASS POLISH: Carga conserva monedas y desbloqueo
+PASS POLISH: Efectos con presupuesto acotado
+POLISH: 318 verificaciones aprobadas

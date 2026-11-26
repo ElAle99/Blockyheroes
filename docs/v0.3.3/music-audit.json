@@ -1,0 +1,34 @@
+[
+  {
+    "file": "01_Menu_Aventura_Brillante.ogg",
+    "channels": 2,
+    "sample_rate": 44100,
+    "seconds": 54.857142857142854,
+    "pages": 57,
+    "sha256": "1b7ee7fa96991b62c645d9d8427ddcd3f155d94027ff189e463147a213527d6f"
+  },
+  {
+    "file": "02_Bosque_Saltarin_Salta_y_Brilla.ogg",
+    "channels": 2,
+    "sample_rate": 44100,
+    "seconds": 49.87013605442177,
+    "pages": 52,
+    "sha256": "81d352f61da7515badbf6073a9dee296282a98e9e133b73519a04e5bfa6ec650"
+  },
+  {
+    "file": "03_Fabrica_de_Trampas_Engranajes.ogg",
+    "channels": 2,
+    "sample_rate": 44100,
+    "seconds": 51.8918820861678,
+    "pages": 54,
+    "sha256": "7c95be5c36aba6ca6bf35f2cd11df0d8049559d27b57442a2d6d09288a0ab2e3"
+  },
+  {
+    "file": "04_Castillo_del_Caos_Batalla_Final.ogg",
+    "channels": 2,
+    "sample_rate": 44100,
+    "seconds": 48.0,
+    "pages": 50,
+    "sha256": "80e5b234ae7454943a47b59d07e35e55899663cc9ec26ac4e62becf9bf2fc1af"
+  }
+]

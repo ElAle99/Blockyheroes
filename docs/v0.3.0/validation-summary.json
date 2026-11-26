@@ -1,0 +1,142 @@
+{
+  "version": "0.3.0",
+  "engine": "4.7.2.stable",
+  "checks": 377,
+  "routes_completed": 12,
+  "exe_sha256": "2d1fcb54384cb921c7f1d1c715b945c55bb1e13d46b16f67c82f347d52f3ee6c",
+  "exe_bytes": 111974472,
+  "screenshots": {
+    "captures\\v0.3.0\\0-power.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\0-shield.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\0.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\1-alarm.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\1-mechanisms.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\2-boss.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\2-phase3.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\2-wind.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\defeat.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\input-jump.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\menu.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\pause.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\results.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\packaged\\0-power.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\packaged\\0-shield.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\packaged\\1-alarm.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\packaged\\1-mechanisms.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\packaged\\2-boss.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\packaged\\2-phase3.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\packaged\\2-wind.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\0-bounce.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\0-chase.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\0-rope.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\0.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\1-alarm.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\1-box.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\1-laser.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\1.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\2-phase3.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\2-wind.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\2.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.0\\release\\menu.png": [
+      960,
+      540
+    ],
+    "captures\\v0.3.0\\zip-extracted\\1-laser.png": [
+      1280,
+      720
+    ]
+  }
+}

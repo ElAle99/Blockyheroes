@@ -1,0 +1,461 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+[   0% ] first_scan_filesystem | Started Inicialización del proyecto (5 steps)
+[   0% ] first_scan_filesystem | Escaneando la estructura del archivo...
+[  16% ] first_scan_filesystem | Cargando nombres de clases globales...
+[  33% ] first_scan_filesystem | Verificando GDExtensions...
+[  50% ] first_scan_filesystem | Creando scripts de carga automática...
+[  66% ] first_scan_filesystem | Inicializando plugins...
+[  83% ] first_scan_filesystem | Iniciando escaneo de archivos...
+[ DONE ] first_scan_filesystem
+
+[   0% ] update_scripts_classes | Started Registrando clases globales... (15 steps)
+[   0% ] update_scripts_classes | 
+[   6% ] update_scripts_classes | 
+[  12% ] update_scripts_classes | 
+[  18% ] update_scripts_classes | 
+[  25% ] update_scripts_classes | 
+[  31% ] update_scripts_classes | 
+[  37% ] update_scripts_classes | 
+[  43% ] update_scripts_classes | 
+[  50% ] update_scripts_classes | 
+[  56% ] update_scripts_classes | 
+[  62% ] update_scripts_classes | 
+[  68% ] update_scripts_classes | 
+[  75% ] update_scripts_classes | 
+[  81% ] update_scripts_classes | 
+[  87% ] update_scripts_classes | 
+[ DONE ] update_scripts_classes
+
+[   0% ] _update_scan_actions | Started Escaneando acciones... (76 steps)
+[   0% ] _update_scan_actions | 0-end.png
+[   1% ] _update_scan_actions | 0-middle.png
+[   2% ] _update_scan_actions | 0-results.png
+[   3% ] _update_scan_actions | 0-start.png
+[   5% ] _update_scan_actions | 1-end.png
+[   6% ] _update_scan_actions | 1-middle.png
+[   7% ] _update_scan_actions | 1-results.png
+[   9% ] _update_scan_actions | 1-start.png
+[  10% ] _update_scan_actions | 2-end.png
+[  11% ] _update_scan_actions | 2-middle.png
+[  12% ] _update_scan_actions | 2-results.png
+[  14% ] _update_scan_actions | 2-start.png
+[  15% ] _update_scan_actions | 0-end.png
+[  16% ] _update_scan_actions | 0-middle.png
+[  18% ] _update_scan_actions | 0-power.png
+[  19% ] _update_scan_actions | 0-results.png
+[  20% ] _update_scan_actions | 0-shield.png
+[  22% ] _update_scan_actions | 0-start.png
+[  23% ] _update_scan_actions | 1-alarm.png
+[  24% ] _update_scan_actions | 1-end.png
+[  25% ] _update_scan_actions | 1-mechanisms.png
+[  27% ] _update_scan_actions | 1-middle.png
+[  28% ] _update_scan_actions | 1-results.png
+[  29% ] _update_scan_actions | 1-start.png
+[  31% ] _update_scan_actions | 2-boss.png
+[  32% ] _update_scan_actions | 2-end.png
+[  33% ] _update_scan_actions | 2-middle.png
+[  35% ] _update_scan_actions | 2-phase3.png
+[  36% ] _update_scan_actions | 2-results.png
+[  37% ] _update_scan_actions | 2-start.png
+[  38% ] _update_scan_actions | 2-wind.png
+[  40% ] _update_scan_actions | menu.png
+[  41% ] _update_scan_actions | 0-end.png
+[  42% ] _update_scan_actions | 0-middle.png
+[  44% ] _update_scan_actions | 0-start.png
+[  45% ] _update_scan_actions | 1-end.png
+[  46% ] _update_scan_actions | 1-middle.png
+[  48% ] _update_scan_actions | 1-start.png
+[  49% ] _update_scan_actions | 2-end.png
+[  50% ] _update_scan_actions | 2-middle.png
+[  51% ] _update_scan_actions | 2-start.png
+[  53% ] _update_scan_actions | menu.png
+[  54% ] _update_scan_actions | 0-1280x720.png
+[  55% ] _update_scan_actions | 0-1366x768.png
+[  57% ] _update_scan_actions | 0-1920x1080.png
+[  58% ] _update_scan_actions | 0-middle.png
+[  59% ] _update_scan_actions | 0-power.png
+[  61% ] _update_scan_actions | 0-shield.png
+[  62% ] _update_scan_actions | 1-1280x720.png
+[  63% ] _update_scan_actions | 1-1366x768.png
+[  64% ] _update_scan_actions | 1-1920x1080.png
+[  66% ] _update_scan_actions | 1-alarm.png
+[  67% ] _update_scan_actions | 1-mechanisms.png
+[  68% ] _update_scan_actions | 2-1280x720.png
+[  70% ] _update_scan_actions | 2-1366x768.png
+[  71% ] _update_scan_actions | 2-1920x1080.png
+[  72% ] _update_scan_actions | 2-boss.png
+[  74% ] _update_scan_actions | 2-phase3.png
+[  75% ] _update_scan_actions | 2-wind.png
+[  76% ] _update_scan_actions | audio-1280x720.png
+[  77% ] _update_scan_actions | audio-1366x768.png
+[  79% ] _update_scan_actions | audio-1920x1080.png
+[  80% ] _update_scan_actions | controls-1280x720.png
+[  81% ] _update_scan_actions | controls-1366x768.png
+[  83% ] _update_scan_actions | controls-1920x1080.png
+[  84% ] _update_scan_actions | defeat.png
+[  85% ] _update_scan_actions | input-jump.png
+[  87% ] _update_scan_actions | menu-1280x720.png
+[  88% ] _update_scan_actions | menu-1366x768.png
+[  89% ] _update_scan_actions | menu-1920x1080.png
+[  90% ] _update_scan_actions | menu.png
+[  92% ] _update_scan_actions | pause.png
+[  93% ] _update_scan_actions | results-1280x720.png
+[  94% ] _update_scan_actions | results-1366x768.png
+[  96% ] _update_scan_actions | results-1920x1080.png
+[  97% ] _update_scan_actions | results.png
+[ DONE ] _update_scan_actions
+
+[   0% ] reimport | Started (Re)Importación de Assets (76 steps)
+[   0% ] reimport | Preparando archivos para reimportarlos...
+[   1% ] reimport | Preparando archivos para reimportarlos...
+[   2% ] reimport | Preparando archivos para reimportarlos...
+[   3% ] reimport | Preparando archivos para reimportarlos...
+[   5% ] reimport | Preparando archivos para reimportarlos...
+[   6% ] reimport | Preparando archivos para reimportarlos...
+[   7% ] reimport | Preparando archivos para reimportarlos...
+[   9% ] reimport | Preparando archivos para reimportarlos...
+[  10% ] reimport | Preparando archivos para reimportarlos...
+[  11% ] reimport | Preparando archivos para reimportarlos...
+[  12% ] reimport | Preparando archivos para reimportarlos...
+[  14% ] reimport | Preparando archivos para reimportarlos...
+[  15% ] reimport | Preparando archivos para reimportarlos...
+[  16% ] reimport | Preparando archivos para reimportarlos...
+[  18% ] reimport | Preparando archivos para reimportarlos...
+[  19% ] reimport | Preparando archivos para reimportarlos...
+[  20% ] reimport | Preparando archivos para reimportarlos...
+[  22% ] reimport | Preparando archivos para reimportarlos...
+[  23% ] reimport | Preparando archivos para reimportarlos...
+[  24% ] reimport | Preparando archivos para reimportarlos...
+[  25% ] reimport | Preparando archivos para reimportarlos...
+[  27% ] reimport | Preparando archivos para reimportarlos...
+[  28% ] reimport | Preparando archivos para reimportarlos...
+[  29% ] reimport | Preparando archivos para reimportarlos...
+[  31% ] reimport | Preparando archivos para reimportarlos...
+[  32% ] reimport | Preparando archivos para reimportarlos...
+[  33% ] reimport | Preparando archivos para reimportarlos...
+[  35% ] reimport | Preparando archivos para reimportarlos...
+[  36% ] reimport | Preparando archivos para reimportarlos...
+[  37% ] reimport | Preparando archivos para reimportarlos...
+[  38% ] reimport | Preparando archivos para reimportarlos...
+[  40% ] reimport | Preparando archivos para reimportarlos...
+[  41% ] reimport | Preparando archivos para reimportarlos...
+[  42% ] reimport | Preparando archivos para reimportarlos...
+[  44% ] reimport | Preparando archivos para reimportarlos...
+[  45% ] reimport | Preparando archivos para reimportarlos...
+[  46% ] reimport | Preparando archivos para reimportarlos...
+[  48% ] reimport | Preparando archivos para reimportarlos...
+[  49% ] reimport | Preparando archivos para reimportarlos...
+[  50% ] reimport | Preparando archivos para reimportarlos...
+[  51% ] reimport | Preparando archivos para reimportarlos...
+[  53% ] reimport | Preparando archivos para reimportarlos...
+[  54% ] reimport | Preparando archivos para reimportarlos...
+[  55% ] reimport | Preparando archivos para reimportarlos...
+[  57% ] reimport | Preparando archivos para reimportarlos...
+[  58% ] reimport | Preparando archivos para reimportarlos...
+[  59% ] reimport | Preparando archivos para reimportarlos...
+[  61% ] reimport | Preparando archivos para reimportarlos...
+[  62% ] reimport | Preparando archivos para reimportarlos...
+[  63% ] reimport | Preparando archivos para reimportarlos...
+[  64% ] reimport | Preparando archivos para reimportarlos...
+[  66% ] reimport | Preparando archivos para reimportarlos...
+[  67% ] reimport | Preparando archivos para reimportarlos...
+[  68% ] reimport | Preparando archivos para reimportarlos...
+[  70% ] reimport | Preparando archivos para reimportarlos...
+[  71% ] reimport | Preparando archivos para reimportarlos...
+[  72% ] reimport | Preparando archivos para reimportarlos...
+[  74% ] reimport | Preparando archivos para reimportarlos...
+[  75% ] reimport | Preparando archivos para reimportarlos...
+[  76% ] reimport | Preparando archivos para reimportarlos...
+[  77% ] reimport | Preparando archivos para reimportarlos...
+[  79% ] reimport | Preparando archivos para reimportarlos...
+[  80% ] reimport | Preparando archivos para reimportarlos...
+[  81% ] reimport | Preparando archivos para reimportarlos...
+[  83% ] reimport | Preparando archivos para reimportarlos...
+[  84% ] reimport | Preparando archivos para reimportarlos...
+[  85% ] reimport | Preparando archivos para reimportarlos...
+[  87% ] reimport | Preparando archivos para reimportarlos...
+[  88% ] reimport | Preparando archivos para reimportarlos...
+[  89% ] reimport | Preparando archivos para reimportarlos...
+[  90% ] reimport | Preparando archivos para reimportarlos...
+[  92% ] reimport | Preparando archivos para reimportarlos...
+[  93% ] reimport | Preparando archivos para reimportarlos...
+[  94% ] reimport | Preparando archivos para reimportarlos...
+[  96% ] reimport | Preparando archivos para reimportarlos...
+[  97% ] reimport | Preparando archivos para reimportarlos...
+[   0% ] reimport | Ejecutando operaciones de pre-reimportación...
+[   0% ] reimport | 2-boss.png
+[   1% ] reimport | 2-1920x1080.png
+[   2% ] reimport | 2-1366x768.png
+[   3% ] reimport | 2-1280x720.png
+[   5% ] reimport | 1-mechanisms.png
+[   6% ] reimport | 1-alarm.png
+[   7% ] reimport | 1-1920x1080.png
+[   9% ] reimport | 1-1366x768.png
+[  10% ] reimport | 1-1280x720.png
+[  11% ] reimport | 0-shield.png
+[  12% ] reimport | 0-power.png
+[  14% ] reimport | 0-middle.png
+[  15% ] reimport | 0-1920x1080.png
+[  16% ] reimport | 0-1366x768.png
+[  18% ] reimport | 0-1280x720.png
+[  19% ] reimport | menu.png
+[  20% ] reimport | 2-start.png
+[  22% ] reimport | 2-middle.png
+[  23% ] reimport | 2-end.png
+[  24% ] reimport | results.png
+[  25% ] reimport | results-1920x1080.png
+[  27% ] reimport | results-1366x768.png
+[  28% ] reimport | results-1280x720.png
+[  29% ] reimport | pause.png
+[  31% ] reimport | menu.png
+[  32% ] reimport | menu-1920x1080.png
+[  33% ] reimport | menu-1366x768.png
+[  35% ] reimport | menu-1280x720.png
+[  36% ] reimport | input-jump.png
+[  37% ] reimport | defeat.png
+[  38% ] reimport | controls-1920x1080.png
+[  40% ] reimport | controls-1366x768.png
+[  41% ] reimport | controls-1280x720.png
+[  42% ] reimport | audio-1920x1080.png
+[  44% ] reimport | audio-1366x768.png
+[  45% ] reimport | audio-1280x720.png
+[  46% ] reimport | 2-wind.png
+[  48% ] reimport | 2-phase3.png
+[  49% ] reimport | 1-alarm.png
+[  50% ] reimport | 0-start.png
+[  51% ] reimport | 0-shield.png
+[  53% ] reimport | 0-results.png
+[  54% ] reimport | 0-power.png
+[  55% ] reimport | 0-middle.png
+[  57% ] reimport | 0-end.png
+[  58% ] reimport | 2-start.png
+[  59% ] reimport | 2-results.png
+[  61% ] reimport | 2-middle.png
+[  62% ] reimport | 2-end.png
+[  63% ] reimport | 1-start.png
+[  64% ] reimport | 1-results.png
+[  66% ] reimport | 1-middle.png
+[  67% ] reimport | 1-end.png
+[  68% ] reimport | 0-start.png
+[  70% ] reimport | 0-results.png
+[  71% ] reimport | 0-middle.png
+[  72% ] reimport | 0-end.png
+[  74% ] reimport | 1-start.png
+[  75% ] reimport | 1-middle.png
+[  76% ] reimport | 1-end.png
+[  77% ] reimport | 0-start.png
+[  79% ] reimport | 0-middle.png
+[  80% ] reimport | 0-end.png
+[  81% ] reimport | menu.png
+[  83% ] reimport | 2-wind.png
+[  84% ] reimport | 2-start.png
+[  85% ] reimport | 2-results.png
+[  87% ] reimport | 2-phase3.png
+[  88% ] reimport | 2-middle.png
+[  89% ] reimport | 2-end.png
+[  90% ] reimport | 2-boss.png
+[  92% ] reimport | 1-start.png
+[  93% ] reimport | 1-results.png
+[  94% ] reimport | 1-middle.png
+[  96% ] reimport | 1-mechanisms.png
+[  97% ] reimport | 1-end.png
+[  98% ] reimport | Finalizando la importación de recursos...
+[ DONE ] reimport
+
+[   0% ] reimport | Started (Re)Importación de Assets (76 steps)
+[   0% ] reimport | Ejecutando operaciones post-reimportación...
+[ DONE ] reimport
+
+[   0% ] savepack | Started Empaquetando (102 steps)
+[   1% ] savepack | Almacenando Archivo: res://.godot/imported/01_Menu_Aventura_Brillante.ogg-401a9123bf406321448edcf564f54a87.oggvorbisstr
+[   1% ] savepack | Almacenando Archivo: res://assets/audio/music/01_Menu_Aventura_Brillante.ogg.import
+[   2% ] savepack | Almacenando Archivo: res://assets/audio/music/LEEME_INTEGRACION_GODOT.md
+[   3% ] savepack | Almacenando Archivo: res://.godot/imported/02_Bosque_Saltarin_Salta_y_Brilla.ogg-080685b64772617dce1bff2eb8da69c7.oggvorbisstr
+[   3% ] savepack | Almacenando Archivo: res://assets/audio/music/02_Bosque_Saltarin_Salta_y_Brilla.ogg.import
+[   4% ] savepack | Almacenando Archivo: res://.godot/imported/03_Fabrica_de_Trampas_Engranajes.ogg-868095078b1e7e5cd84e29d017b47330.oggvorbisstr
+[   4% ] savepack | Almacenando Archivo: res://assets/audio/music/03_Fabrica_de_Trampas_Engranajes.ogg.import
+[   5% ] savepack | Almacenando Archivo: res://.godot/imported/04_Castillo_del_Caos_Batalla_Final.ogg-683b7ddccee5d117ce8ea9269bb3979d.oggvorbisstr
+[   5% ] savepack | Almacenando Archivo: res://assets/audio/music/04_Castillo_del_Caos_Batalla_Final.ogg.import
+[   6% ] savepack | Almacenando Archivo: res://assets/audio/music/manifest.json
+[   7% ] savepack | Almacenando Archivo: res://.godot/imported/alarm.wav-2a8fd0998cff7f0838a049073b8986b1.sample
+[   7% ] savepack | Almacenando Archivo: res://assets/audio/alarm.wav.import
+[   8% ] savepack | Almacenando Archivo: res://.godot/imported/coin.wav-e1bec9e9502a5df388e6fd33d4bb5689.sample
+[   8% ] savepack | Almacenando Archivo: res://assets/audio/coin.wav.import
+[   9% ] savepack | Almacenando Archivo: res://.godot/imported/crystal.wav-6697aa272acd4b95395c5da3238d8482.sample
+[   9% ] savepack | Almacenando Archivo: res://assets/audio/crystal.wav.import
+[  10% ] savepack | Almacenando Archivo: res://.godot/imported/hurt.wav-e638edfaf88190ba3ffee0adc26b7375.sample
+[  10% ] savepack | Almacenando Archivo: res://assets/audio/hurt.wav.import
+[  11% ] savepack | Almacenando Archivo: res://.godot/imported/impact.wav-69c408f3f3e73daf7c3030beaa0507af.sample
+[  11% ] savepack | Almacenando Archivo: res://assets/audio/impact.wav.import
+[  12% ] savepack | Almacenando Archivo: res://.godot/imported/jump.wav-7ea4d93114fa52c0b9979f6b2117f13f.sample
+[  12% ] savepack | Almacenando Archivo: res://assets/audio/jump.wav.import
+[  13% ] savepack | Almacenando Archivo: res://.godot/imported/music.wav-2937b162566447d772a8d6d8478cb5b0.sample
+[  13% ] savepack | Almacenando Archivo: res://assets/audio/music.wav.import
+[  14% ] savepack | Almacenando Archivo: res://.godot/imported/power.wav-607ccda4148e8dc75cefb22a111ce8ed.sample
+[  14% ] savepack | Almacenando Archivo: res://assets/audio/power.wav.import
+[  16% ] savepack | Almacenando Archivo: res://.godot/imported/star.wav-e7166bcaafb9a6f06e64a7a98ef47ff8.sample
+[  16% ] savepack | Almacenando Archivo: res://assets/audio/star.wav.import
+[  17% ] savepack | Almacenando Archivo: res://.godot/imported/switch.wav-07ea2fe3a03d6c5abe64ad25d70092f8.sample
+[  17% ] savepack | Almacenando Archivo: res://assets/audio/switch.wav.import
+[  18% ] savepack | Almacenando Archivo: res://.godot/imported/win.wav-ed9b591a574a24bf30e29686ed78ad6a.sample
+[  18% ] savepack | Almacenando Archivo: res://assets/audio/win.wav.import
+[  19% ] savepack | Almacenando Archivo: res://.godot/imported/bloop.png-ef433a4f43dabd37730339d7db977880.ctex
+[  19% ] savepack | Almacenando Archivo: res://assets/characters/bloop.png.import
+[  20% ] savepack | Almacenando Archivo: res://.godot/imported/luma.png-8113c06645e9a7825a100cea408bf483.ctex
+[  20% ] savepack | Almacenando Archivo: res://assets/characters/luma.png.import
+[  21% ] savepack | Almacenando Archivo: res://.godot/imported/niko.png-9e8629cf2cd30821fb22bde29acd6901.ctex
+[  21% ] savepack | Almacenando Archivo: res://assets/characters/niko.png.import
+[  22% ] savepack | Almacenando Archivo: res://.godot/imported/trix.png-f5b1fac51d03c22c4c2a1911d66c143c.ctex
+[  22% ] savepack | Almacenando Archivo: res://assets/characters/trix.png.import
+[  23% ] savepack | Almacenando Archivo: res://.godot/imported/enemy_0.png-1dde6dfca17ba56288236f0724f79e43.ctex
+[  23% ] savepack | Almacenando Archivo: res://assets/enemies/enemy_0.png.import
+[  24% ] savepack | Almacenando Archivo: res://.godot/imported/enemy_1.png-060734278f9c66acdedce7c599a2ffbd.ctex
+[  24% ] savepack | Almacenando Archivo: res://assets/enemies/enemy_1.png.import
+[  25% ] savepack | Almacenando Archivo: res://.godot/imported/enemy_2.png-01fa751dbd6dc4e4cd8e32d9fc849aa4.ctex
+[  25% ] savepack | Almacenando Archivo: res://assets/enemies/enemy_2.png.import
+[  26% ] savepack | Almacenando Archivo: res://.godot/imported/icon.png-b2186b5b4a56bd57079f80a9dcb82304.ctex
+[  26% ] savepack | Almacenando Archivo: res://assets/ui/icon.png.import
+[  27% ] savepack | Almacenando Archivo: res://.godot/imported/logo.png-d34d183e6fc605a54aaa32000f044bbc.ctex
+[  27% ] savepack | Almacenando Archivo: res://assets/ui/logo.png.import
+[  28% ] savepack | Almacenando Archivo: res://.godot/imported/polish_coin.png-3cf16b4b13bd4aaa455fb22fcb646ad3.ctex
+[  28% ] savepack | Almacenando Archivo: res://assets/ui/polish_coin.png.import
+[  30% ] savepack | Almacenando Archivo: res://.godot/imported/polish_crystal.png-61471381415c12e3cdea27e2c20274fd.ctex
+[  30% ] savepack | Almacenando Archivo: res://assets/ui/polish_crystal.png.import
+[  31% ] savepack | Almacenando Archivo: res://.godot/imported/polish_empty.png-0856808327f5eb8dbbd4535a93eb0bc7.ctex
+[  31% ] savepack | Almacenando Archivo: res://assets/ui/polish_empty.png.import
+[  32% ] savepack | Almacenando Archivo: res://.godot/imported/polish_star.png-2be1373fb86a6b1dfddf9fb2572517e3.ctex
+[  32% ] savepack | Almacenando Archivo: res://assets/ui/polish_star.png.import
+[  33% ] savepack | Almacenando Archivo: res://.godot/imported/polish_warning.png-d6d1a108a5af95baf24b2476cdf6a4bb.ctex
+[  33% ] savepack | Almacenando Archivo: res://assets/ui/polish_warning.png.import
+[  33% ] savepack | Almacenando Archivo: res://.godot/imported/powers.png-e173c5277cd09107d47ffc3927cfb9d3.ctex
+[  33% ] savepack | Almacenando Archivo: res://assets/ui/powers.png.import
+[  34% ] savepack | Almacenando Archivo: res://.godot/imported/adventure.png-b3a157f046981c0e057d163a4443e17c.ctex
+[  34% ] savepack | Almacenando Archivo: res://assets/world/adventure.png.import
+[  35% ] savepack | Almacenando Archivo: res://.godot/imported/background_0.png-2ec4607e7e9cb7e6b9cbd5608612927f.ctex
+[  35% ] savepack | Almacenando Archivo: res://assets/world/background_0.png.import
+[  36% ] savepack | Almacenando Archivo: res://.godot/imported/background_1.png-1c1e307303b20809e10bc4abbb2febaa.ctex
+[  36% ] savepack | Almacenando Archivo: res://assets/world/background_1.png.import
+[  37% ] savepack | Almacenando Archivo: res://.godot/imported/background_2.png-6235728f8e49fe20347e6a95c3cec552.ctex
+[  37% ] savepack | Almacenando Archivo: res://assets/world/background_2.png.import
+[  38% ] savepack | Almacenando Archivo: res://.godot/imported/lava.png-36d07fdc9847e91b93e22442fdcda7e4.ctex
+[  38% ] savepack | Almacenando Archivo: res://assets/world/lava.png.import
+[  39% ] savepack | Almacenando Archivo: res://.godot/imported/midground_0.png-465912e29aaefb245ca8c877d56e6f09.ctex
+[  39% ] savepack | Almacenando Archivo: res://assets/world/midground_0.png.import
+[  40% ] savepack | Almacenando Archivo: res://.godot/imported/midground_1.png-1c868266396b92af2ba8b18e372f1e8e.ctex
+[  40% ] savepack | Almacenando Archivo: res://assets/world/midground_1.png.import
+[  41% ] savepack | Almacenando Archivo: res://.godot/imported/midground_2.png-ab0190f8add592797b2988816aad354a.ctex
+[  41% ] savepack | Almacenando Archivo: res://assets/world/midground_2.png.import
+[  43% ] savepack | Almacenando Archivo: res://.godot/imported/props.png-c899afbee582af749572b69239c1e051.ctex
+[  43% ] savepack | Almacenando Archivo: res://assets/world/props.png.import
+[  44% ] savepack | Almacenando Archivo: res://.godot/imported/tile_0.png-10cdd09d012fb4b78b2ef8a7ccada60b.ctex
+[  44% ] savepack | Almacenando Archivo: res://assets/world/tile_0.png.import
+[  45% ] savepack | Almacenando Archivo: res://.godot/imported/tile_1.png-2523b1686c2d76f735b7f541e3378ea4.ctex
+[  45% ] savepack | Almacenando Archivo: res://assets/world/tile_1.png.import
+[  46% ] savepack | Almacenando Archivo: res://.godot/imported/tile_2.png-7ed5c277d894b9b51dc4ee43638f2066.ctex
+[  46% ] savepack | Almacenando Archivo: res://assets/world/tile_2.png.import
+[  47% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-19246414aa9fb561ced4b8dce477acec-default_bus_layout.res
+[  48% ] savepack | Almacenando Archivo: res://scripts/systems/audio.gdc
+[  49% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-3ad5c15c4f3250da0cc7c1af1770d85f-main.scn
+[  50% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-b59244df78b1aa5d37e14d3a2f2ad4b5-trap.scn
+[  51% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-3a70f39f2fedad957aca147b48ab82f0-portal.scn
+[  52% ] savepack | Almacenando Archivo: res://scripts/main.gdc
+[  53% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-e191fa45099b1bc351034e8d0c758751-checkpoint.scn
+[  54% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-5f37b922c44c9d1b82e3bd3d56cd5036-collectible.scn
+[  55% ] savepack | Almacenando Archivo: res://assets/ART_LICENSE.txt
+[  56% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-abd96c65610d3a1d34fb01e3f84e66b7-enemy.scn
+[  58% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-6f28efb5934b106138d5677a858e70e6-button.scn
+[  59% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-0d41da70587c257eaa3b6afc5d13c57a-barrier.scn
+[  60% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-7632c67b6b3124ae7134ce94a9833a20-platform.scn
+[  61% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-fa5b63a6fd6ac23a209eb2aca1898acb-coins.res
+[  62% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-757e64b4860da6bf23a4825a825d1377-strike.res
+[  63% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-c51f1774cbc639a593f99c5148c996f3-shield.res
+[  64% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-354588fa01f4ef3e902fa31a792d74f8-glide.res
+[  65% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-c107236ab6aa899a628ce7efe1eed2e8-dash.res
+[  66% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-20771cac84f33c698188ede4d82a5e51-bounce.res
+[  66% ] savepack | Almacenando Archivo: res://levels/levels.gdc
+[  67% ] savepack | Almacenando Archivo: res://levels/adventure_layout.gdc
+[  68% ] savepack | Almacenando Archivo: res://scripts/systems/art.gdc
+[  69% ] savepack | Almacenando Archivo: res://scripts/presentation/notifications.gdc
+[  71% ] savepack | Almacenando Archivo: res://scripts/presentation/hud_strip.gdc
+[  72% ] savepack | Almacenando Archivo: res://scripts/presentation/coin_patterns.gdc
+[  73% ] savepack | Almacenando Archivo: res://scripts/presentation/coin_config.gdc
+[  74% ] savepack | Almacenando Archivo: res://scripts/components/platform.gdc
+[  75% ] savepack | Almacenando Archivo: res://scripts/components/lava.gdc
+[  76% ] savepack | Almacenando Archivo: res://scripts/components/enemy.gdc
+[  77% ] savepack | Almacenando Archivo: res://scripts/abilities/power_definition.gdc
+[  78% ] savepack | Almacenando Archivo: res://scripts/abilities/power_controller.gdc
+[  79% ] savepack | Almacenando Archivo: res://.godot/exported/133200997/export-67f0f961817a7fd1c7b851f4fe38a3bb-crate.scn
+[  80% ] savepack | Almacenando Archivo: res://scripts/components/effects.gdc
+[  81% ] savepack | Almacenando Archivo: res://scripts/components/crate.gdc
+[  82% ] savepack | Almacenando Archivo: res://scripts/components/boss.gdc
+[  83% ] savepack | Almacenando Archivo: res://scripts/adventure/portal.gdc
+[  85% ] savepack | Almacenando Archivo: res://scripts/adventure/navigation.gdc
+[  86% ] savepack | Almacenando Archivo: res://scripts/adventure/gadget.gdc
+[  87% ] savepack | Almacenando Archivo: res://scripts/adventure/collectible.gdc
+[  88% ] savepack | Almacenando Archivo: res://scripts/adventure/checkpoint.gdc
+[  89% ] savepack | Almacenando Archivo: res://scripts/adventure/capture_setup.gdc
+[  90% ] savepack | Almacenando Archivo: res://scripts/adventure/button.gdc
+[  91% ] savepack | Almacenando Archivo: res://scripts/adventure/barrier.gdc
+[  92% ] savepack | Almacenando Archivo: res://scripts/adventure/adventure.gdc
+[  93% ] savepack | Almacenando Archivo: res://scripts/hero.gdc
+[  94% ] savepack | Almacenando Archivo: res://scripts/systems/progress.gdc
+[  95% ] savepack | Almacenando Archivo: res://scripts/systems/music_manager.gdc
+[  96% ] savepack | Almacenando Archivo: res://scripts/systems/interface.gdc
+[  97% ] savepack | Almacenando Archivo: res://scripts/systems/background.gdc
+[  97% ] savepack | Almacenando Archivo: res://default_bus_layout.tres.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/systems/audio.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scenes/main.tscn.remap
+[  97% ] savepack | Almacenando Archivo: res://scenes/components/trap.tscn.remap
+[  97% ] savepack | Almacenando Archivo: res://scenes/components/portal.tscn.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/main.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scenes/components/checkpoint.tscn.remap
+[  97% ] savepack | Almacenando Archivo: res://scenes/components/collectible.tscn.remap
+[  97% ] savepack | Almacenando Archivo: res://scenes/components/enemy.tscn.remap
+[  97% ] savepack | Almacenando Archivo: res://scenes/components/button.tscn.remap
+[  97% ] savepack | Almacenando Archivo: res://scenes/components/barrier.tscn.remap
+[  97% ] savepack | Almacenando Archivo: res://scenes/components/platform.tscn.remap
+[  97% ] savepack | Almacenando Archivo: res://resources/presentation/coins.tres.remap
+[  97% ] savepack | Almacenando Archivo: res://resources/powers/strike.tres.remap
+[  97% ] savepack | Almacenando Archivo: res://resources/powers/shield.tres.remap
+[  97% ] savepack | Almacenando Archivo: res://resources/powers/glide.tres.remap
+[  97% ] savepack | Almacenando Archivo: res://resources/powers/dash.tres.remap
+[  97% ] savepack | Almacenando Archivo: res://resources/powers/bounce.tres.remap
+[  97% ] savepack | Almacenando Archivo: res://levels/levels.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://levels/adventure_layout.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/systems/art.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/presentation/notifications.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/presentation/hud_strip.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/presentation/coin_patterns.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/presentation/coin_config.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/components/platform.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/components/lava.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/components/enemy.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/abilities/power_definition.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/abilities/power_controller.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scenes/components/crate.tscn.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/components/effects.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/components/crate.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/components/boss.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/adventure/portal.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/adventure/navigation.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/adventure/gadget.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/adventure/collectible.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/adventure/checkpoint.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/adventure/capture_setup.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/adventure/button.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/adventure/barrier.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/adventure/adventure.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/hero.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/systems/progress.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/systems/music_manager.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/systems/interface.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://scripts/systems/background.gd.remap
+[  97% ] savepack | Almacenando Archivo: res://.godot/global_script_class_cache.cfg
+[  97% ] savepack | Almacenando Archivo: res://assets/ui/icon.png
+[  97% ] savepack | Almacenando Archivo: res://.godot/uid_cache.bin
+[  97% ] savepack | Almacenando Archivo: res://project.binary
+[ DONE ] savepack
+

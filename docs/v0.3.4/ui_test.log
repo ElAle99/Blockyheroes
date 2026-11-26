@@ -1,0 +1,102 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS UI: Elemento dentro del lienzo: imagen
+PASS UI: Elemento dentro del lienzo: ¡TU PRÓXIMA AVENTU
+PASS UI: Elemento dentro del lienzo: Cuatro héroes. Tre
+PASS UI: Elemento dentro del lienzo: AVENTURA ÁGIL · 0.
+PASS UI: Elemento dentro del lienzo: EXPLORADOR
+PASS UI: Elemento dentro del lienzo: NIKO
+PASS UI: Elemento dentro del lienzo: Gato explorador
+Ág
+PASS UI: Elemento dentro del lienzo: SELECCIONADO
+PASS UI: Elemento dentro del lienzo: SOÑADORA
+PASS UI: Elemento dentro del lienzo: LUMA
+PASS UI: Elemento dentro del lienzo: Conejita mágica
+Sa
+PASS UI: Elemento dentro del lienzo: ELEGIR
+PASS UI: Elemento dentro del lienzo: REBOTADOR
+PASS UI: Elemento dentro del lienzo: BLOOP
+PASS UI: Elemento dentro del lienzo: Gelatina alegre
+Re
+PASS UI: Elemento dentro del lienzo: ELEGIR
+PASS UI: Elemento dentro del lienzo: INVENTOR
+PASS UI: Elemento dentro del lienzo: TRIX
+PASS UI: Elemento dentro del lienzo: Mapache inventor
+E
+PASS UI: Elemento dentro del lienzo: ELEGIR
+PASS UI: Elemento dentro del lienzo: CONTROLES
+PASS UI: Elemento dentro del lienzo: ELEGIR AVENTURA  →
+PASS UI: Elemento dentro del lienzo: RÉCORDS
+PASS UI: Cuatro tarjetas, una seleccionada
+PASS UI: Selección real mediante botón
+PASS UI: Botón de selección de nivel
+PASS UI: Dos niveles bloqueados inicialmente
+PASS UI: Elemento dentro del lienzo: ELIGE TU AVENTURA
+PASS UI: Elemento dentro del lienzo: Del bosque al cast
+PASS UI: Elemento dentro del lienzo: BLOCKY HEROES · VI
+PASS UI: Elemento dentro del lienzo: imagen
+PASS UI: Elemento dentro del lienzo: 01  Bosque Saltarí
+PASS UI: Elemento dentro del lienzo: Mejor: 0 puntos
+PASS UI: Elemento dentro del lienzo: JUGAR  →
+PASS UI: Elemento dentro del lienzo: imagen
+PASS UI: Elemento dentro del lienzo: 02  Fábrica de Tra
+PASS UI: Elemento dentro del lienzo: Completa el nivel 
+PASS UI: Elemento dentro del lienzo: BLOQUEADO
+PASS UI: Elemento dentro del lienzo: imagen
+PASS UI: Elemento dentro del lienzo: 03  Castillo del C
+PASS UI: Elemento dentro del lienzo: Completa el nivel 
+PASS UI: Elemento dentro del lienzo: BLOQUEADO
+PASS UI: Elemento dentro del lienzo: ← HÉROES
+PASS UI: Elemento dentro del lienzo: LUMA está listo pa
+PASS UI: Iniciar partida desde UI
+PASS UI: Elemento dentro del lienzo: LUMA
+PASS UI: Elemento dentro del lienzo: 01 · Bosque Saltar
+PASS UI: Elemento dentro del lienzo: ♥♥♥
+PASS UI: Elemento dentro del lienzo: ★ 1 → en 1%
+Tramo 
+PASS UI: Elemento dentro del lienzo: imagen
+PASS UI: Elemento dentro del lienzo: 0 / 3
+PASS UI: Elemento dentro del lienzo: imagen
+PASS UI: Elemento dentro del lienzo: 0
+PASS UI: Elemento dentro del lienzo: 07:00
+PASS UI: Elemento dentro del lienzo: imagen
+PASS UI: Elemento dentro del lienzo: Q · Recoge un orbe
+PASS UI: Elemento dentro del lienzo: 
+PASS UI: Elemento dentro del lienzo: imagen
+PASS UI: Elemento dentro del lienzo: 0 / 100
+PASS UI: Elemento dentro del lienzo: Extra ★ 0
+PASS UI: Elemento dentro del lienzo: 
+PASS UI: Elemento dentro del lienzo: 
+PASS UI: Elemento dentro del lienzo: Ⅱ
+PASS UI: Pausa mediante botón
+PASS UI: Elemento dentro del lienzo: AVENTURA EN PAUSA
+PASS UI: Elemento dentro del lienzo: CONTINUAR
+PASS UI: Elemento dentro del lienzo: CONTROLES
+PASS UI: Elemento dentro del lienzo: REINICIAR NIVEL
+PASS UI: Elemento dentro del lienzo: MENÚ PRINCIPAL
+PASS UI: Elemento dentro del lienzo: SONIDO
+PASS UI: Elemento dentro del lienzo: ★1 1% · ★2 48% · ★
+PASS UI: Elemento dentro del lienzo: M · Música y efect
+PASS UI: Continuar mediante botón
+PASS UI: Elemento dentro del lienzo: ¡NIVEL COMPLETADO!
+PASS UI: Elemento dentro del lienzo: Bosque Saltarín · 
+PASS UI: Elemento dentro del lienzo: ★ 0 / 3 estrellas
+
+PASS UI: Elemento dentro del lienzo: SIGUIENTE NIVEL →
+PASS UI: Elemento dentro del lienzo: SELECCIÓN DE NIVEL
+PASS UI: Elemento dentro del lienzo: Poderes: 0 · Extra
+PASS UI: Completar desbloquea el siguiente
+PASS UI: Siguiente nivel desde resultados
+PASS UI: Elemento dentro del lienzo: CÓMO JUGAR
+PASS UI: Elemento dentro del lienzo: Todos los controle
+PASS UI: Elemento dentro del lienzo: BLOCKY HEROES · VI
+PASS UI: Elemento dentro del lienzo: A/D o flechas: mov
+PASS UI: Elemento dentro del lienzo: ← VOLVER
+PASS UI: Elemento dentro del lienzo: SALÓN DE LA FAMA
+PASS UI: Elemento dentro del lienzo: Tus diez mejores r
+PASS UI: Elemento dentro del lienzo: BLOCKY HEROES · VI
+PASS UI: Elemento dentro del lienzo: 01   LUMA     Nive
+PASS UI: Elemento dentro del lienzo: ← VOLVER
+UI: 91 verificaciones aprobadas

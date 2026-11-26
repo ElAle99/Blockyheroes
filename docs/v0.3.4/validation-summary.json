@@ -1,0 +1,372 @@
+{
+  "version": "0.3.4",
+  "engine": "4.7.2.stable",
+  "checks": 1963,
+  "routes_completed": 12,
+  "exe_sha256": "fbb7e2106a461c4322cf5e545e64a7c6735206792ba076cb0855516403699310",
+  "exe_bytes": 115651168,
+  "additional_export_checks": {
+    "powers": 61,
+    "graphical_powers": 13,
+    "polish": 318,
+    "ending": 252,
+    "music": 42,
+    "complete_music_loops_reference": "0.3.2"
+  },
+  "portable_smoke": true,
+  "audio_unchanged_since": "0.3.2",
+  "music_tracks": [
+    {
+      "file": "01_Menu_Aventura_Brillante.ogg",
+      "channels": 2,
+      "sample_rate": 44100,
+      "seconds": 54.857142857142854,
+      "pages": 57,
+      "sha256": "1b7ee7fa96991b62c645d9d8427ddcd3f155d94027ff189e463147a213527d6f"
+    },
+    {
+      "file": "02_Bosque_Saltarin_Salta_y_Brilla.ogg",
+      "channels": 2,
+      "sample_rate": 44100,
+      "seconds": 49.87013605442177,
+      "pages": 52,
+      "sha256": "81d352f61da7515badbf6073a9dee296282a98e9e133b73519a04e5bfa6ec650"
+    },
+    {
+      "file": "03_Fabrica_de_Trampas_Engranajes.ogg",
+      "channels": 2,
+      "sample_rate": 44100,
+      "seconds": 51.8918820861678,
+      "pages": 54,
+      "sha256": "7c95be5c36aba6ca6bf35f2cd11df0d8049559d27b57442a2d6d09288a0ab2e3"
+    },
+    {
+      "file": "04_Castillo_del_Caos_Batalla_Final.ogg",
+      "channels": 2,
+      "sample_rate": 44100,
+      "seconds": 48.0,
+      "pages": 50,
+      "sha256": "80e5b234ae7454943a47b59d07e35e55899663cc9ec26ac4e62becf9bf2fc1af"
+    }
+  ],
+  "full_music_playback": [
+    {
+      "captured_frames": 2647552,
+      "natural_loop": true,
+      "peak": 0.100945733487606,
+      "rms": 0.0180807780784095,
+      "seconds": 54.8571434020996,
+      "track": "menu"
+    },
+    {
+      "captured_frames": 2408448,
+      "natural_loop": true,
+      "peak": 0.0971147567033768,
+      "rms": 0.0163237045678144,
+      "seconds": 49.8701362609863,
+      "track": "forest"
+    },
+    {
+      "captured_frames": 2505216,
+      "natural_loop": true,
+      "peak": 0.0962072387337685,
+      "rms": 0.0187238958191903,
+      "seconds": 51.8918838500977,
+      "track": "factory"
+    },
+    {
+      "captured_frames": 2318336,
+      "natural_loop": true,
+      "peak": 0.102362014353275,
+      "rms": 0.0212151925317797,
+      "seconds": 48.0,
+      "track": "castle"
+    }
+  ],
+  "screenshots": {
+    "captures\\v0.3.4\\0-1280x720.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\0-1366x768.png": [
+      1365,
+      768
+    ],
+    "captures\\v0.3.4\\0-1920x1080.png": [
+      1920,
+      1080
+    ],
+    "captures\\v0.3.4\\0-power.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\0-shield.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\1-1280x720.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\1-1366x768.png": [
+      1365,
+      768
+    ],
+    "captures\\v0.3.4\\1-1920x1080.png": [
+      1920,
+      1080
+    ],
+    "captures\\v0.3.4\\1-alarm.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\1-mechanisms.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\2-1280x720.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\2-1366x768.png": [
+      1365,
+      768
+    ],
+    "captures\\v0.3.4\\2-1920x1080.png": [
+      1920,
+      1080
+    ],
+    "captures\\v0.3.4\\2-boss.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\2-phase3.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\2-wind.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\audio-1280x720.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\audio-1366x768.png": [
+      1365,
+      768
+    ],
+    "captures\\v0.3.4\\audio-1920x1080.png": [
+      1920,
+      1080
+    ],
+    "captures\\v0.3.4\\controls-1280x720.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\controls-1366x768.png": [
+      1365,
+      768
+    ],
+    "captures\\v0.3.4\\controls-1920x1080.png": [
+      1920,
+      1080
+    ],
+    "captures\\v0.3.4\\defeat.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\input-jump.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\menu-1280x720.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\menu-1366x768.png": [
+      1365,
+      768
+    ],
+    "captures\\v0.3.4\\menu-1920x1080.png": [
+      1920,
+      1080
+    ],
+    "captures\\v0.3.4\\menu.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\pause.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\results-1280x720.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\results-1366x768.png": [
+      1365,
+      768
+    ],
+    "captures\\v0.3.4\\results-1920x1080.png": [
+      1920,
+      1080
+    ],
+    "captures\\v0.3.4\\results.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\0-end.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\0-middle.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\0-results.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\0-start.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\1-end.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\1-middle.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\1-results.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\1-start.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\2-end.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\2-middle.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\2-results.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\goals\\2-start.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\0-end.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\0-heart-after.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\0-heart-before.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\0-middle.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\0-power.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\0-results.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\0-shield.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\0-start.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\1-alarm.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\1-end.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\1-heart-after.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\1-heart-before.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\1-mechanisms.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\1-middle.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\1-results.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\1-start.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\2-boss.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\2-end.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\2-heart-after.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\2-heart-before.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\2-middle.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\2-phase3.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\2-results.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\2-start.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\packaged\\2-wind.png": [
+      1280,
+      720
+    ],
+    "captures\\v0.3.4\\portable\\menu.png": [
+      1280,
+      720
+    ]
+  }
+}

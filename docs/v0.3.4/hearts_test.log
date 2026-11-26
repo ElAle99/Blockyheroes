@@ -1,0 +1,233 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS HEARTS: Recuperación distribuida 0/0
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 0/1
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 0/2
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 1/0
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 1/1
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 1/2
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 2/0
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 2/1
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 2/2
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 3/0
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 3/1
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+PASS HEARTS: Recuperación distribuida 3/2
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Corazón sobre suelo accesible
+PASS HEARTS: Vida llena conserva corazón para después
+PASS HEARTS: Contacto físico recupera una vida sin superar máximo
+PASS HEARTS: Un corazón no cura dos veces
+PASS HEARTS: Checkpoint no duplica curación gastada
+PASS HEARTS: Curar no altera estrellas ni monedas
+HEARTS: 228 verificaciones aprobadas

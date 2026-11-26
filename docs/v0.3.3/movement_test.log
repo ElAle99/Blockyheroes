@@ -1,0 +1,30 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS MOVEMENT: Altura variable según liberación: héroe 0
+PASS MOVEMENT: Frenado preciso: héroe 0
+PASS MOVEMENT: Control aéreo: héroe 0
+PASS MOVEMENT: Altura variable según liberación: héroe 1
+PASS MOVEMENT: Frenado preciso: héroe 1
+PASS MOVEMENT: Control aéreo: héroe 1
+PASS MOVEMENT: Altura variable según liberación: héroe 2
+PASS MOVEMENT: Frenado preciso: héroe 2
+PASS MOVEMENT: Control aéreo: héroe 2
+PASS MOVEMENT: Altura variable según liberación: héroe 3
+PASS MOVEMENT: Frenado preciso: héroe 3
+PASS MOVEMENT: Control aéreo: héroe 3
+PASS MOVEMENT: Fragmento por Area2D no altera estrellas principales
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 0/0
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 0/1
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 0/2
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 1/0
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 1/1
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 1/2
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 2/0
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 2/1
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 2/2
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 3/0
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 3/1
+PASS MOVEMENT: Escalón permite aterrizar en plataforma principal 3/2
+MOVEMENT: 25 verificaciones aprobadas

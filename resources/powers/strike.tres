@@ -1,0 +1,11 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/abilities/power_definition.gd" id="1"]
+[resource]
+script = ExtResource("1")
+id = "strike"
+title = "Golpe poderoso"
+duration = 0.5
+charges = 2
+magnitude = 175.0
+color = Color(1, 0.66, 0.28, 1)
+description = "Q: rompe acero, activa mecanismos y golpea enemigos."

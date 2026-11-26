@@ -1,0 +1,12 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+ROUTE STATUS 0/0 60.0s x=20185 stars=1 hp=1 retries=0 power=
+ROUTE STATUS 0/0 120.0s x=35422 stars=1 hp=3 retries=1 power=bounce
+ROUTE STATUS 0/0 180.0s x=55223 stars=2 hp=2 retries=1 power=bounce
+ROUTE STATUS 0/0 240.0s x=69224 stars=2 hp=3 retries=2 power=bounce
+ROUTE STATUS 0/0 300.0s x=91052 stars=2 hp=1 retries=2 power=
+ROUTE STATUS 0/0 360.0s x=107759 stars=3 hp=3 retries=3 power=bounce
+PASS ROUTE: hero=0 stage=0 seconds=360.2 retries=3 powers=2 hp=3
+ROUTES: 1/1 complete; physical movement, acquired powers, normal checkpoint retries; no test teleport or altered health

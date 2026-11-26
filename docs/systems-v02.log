@@ -1,0 +1,126 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS: Nueve animaciones, héroe 0
+PASS: Seis frames: 0 idle
+PASS: Seis frames: 0 walk
+PASS: Seis frames: 0 run
+PASS: Seis frames: 0 jump
+PASS: Seis frames: 0 double_jump
+PASS: Seis frames: 0 fall
+PASS: Seis frames: 0 damage
+PASS: Seis frames: 0 celebrate
+PASS: Seis frames: 0 die
+PASS: Colisión suelo: 0
+PASS: Resistencia diferenciada
+PASS: Movimiento real: 0
+PASS: Salto físico
+PASS: Segundo salto
+PASS: Tercer salto bloqueado
+PASS: Nueve animaciones, héroe 1
+PASS: Seis frames: 1 idle
+PASS: Seis frames: 1 walk
+PASS: Seis frames: 1 run
+PASS: Seis frames: 1 jump
+PASS: Seis frames: 1 double_jump
+PASS: Seis frames: 1 fall
+PASS: Seis frames: 1 damage
+PASS: Seis frames: 1 celebrate
+PASS: Seis frames: 1 die
+PASS: Colisión suelo: 1
+PASS: Resistencia diferenciada
+PASS: Movimiento real: 1
+PASS: Salto físico
+PASS: Segundo salto
+PASS: Tercer salto bloqueado
+PASS: Nueve animaciones, héroe 2
+PASS: Seis frames: 2 idle
+PASS: Seis frames: 2 walk
+PASS: Seis frames: 2 run
+PASS: Seis frames: 2 jump
+PASS: Seis frames: 2 double_jump
+PASS: Seis frames: 2 fall
+PASS: Seis frames: 2 damage
+PASS: Seis frames: 2 celebrate
+PASS: Seis frames: 2 die
+PASS: Colisión suelo: 2
+PASS: Resistencia diferenciada
+PASS: Movimiento real: 2
+PASS: Salto físico
+PASS: Segundo salto
+PASS: Tercer salto bloqueado
+PASS: Nueve animaciones, héroe 3
+PASS: Seis frames: 3 idle
+PASS: Seis frames: 3 walk
+PASS: Seis frames: 3 run
+PASS: Seis frames: 3 jump
+PASS: Seis frames: 3 double_jump
+PASS: Seis frames: 3 fall
+PASS: Seis frames: 3 damage
+PASS: Seis frames: 3 celebrate
+PASS: Seis frames: 3 die
+PASS: Colisión suelo: 3
+PASS: Resistencia diferenciada
+PASS: Movimiento real: 3
+PASS: Salto físico
+PASS: Segundo salto
+PASS: Tercer salto bloqueado
+PASS: Longitud nivel 0
+PASS: Estrellas definidas
+PASS: Recorrido con plataformas
+PASS: Plataforma móvil conserva posición horizontal
+PASS: Transporte real sobre plataforma móvil
+PASS: Pausa detiene reloj
+PASS: Continuar pausa
+PASS: Caja empujable
+PASS: Caja destructible
+PASS: Enemigo derrotado
+PASS: Checkpoint al avanzar
+PASS: Reaparición en checkpoint
+PASS: Derrota por corazones
+PASS: Longitud nivel 1
+PASS: Estrellas definidas
+PASS: Recorrido con plataformas
+PASS: Plataforma móvil conserva posición horizontal
+PASS: Transporte real sobre plataforma móvil
+PASS: Pausa detiene reloj
+PASS: Continuar pausa
+PASS: Compuerta inicialmente sólida
+PASS: Interruptor abre compuerta
+PASS: Caja empujable
+PASS: Caja destructible
+PASS: Enemigo derrotado
+PASS: Checkpoint al avanzar
+PASS: Reaparición en checkpoint
+PASS: Derrota por corazones
+PASS: Longitud nivel 2
+PASS: Estrellas definidas
+PASS: Recorrido con plataformas
+PASS: Plataforma móvil conserva posición horizontal
+PASS: Transporte real sobre plataforma móvil
+PASS: Pausa detiene reloj
+PASS: Continuar pausa
+PASS: Compuerta inicialmente sólida
+PASS: Interruptor abre compuerta
+PASS: Caja empujable
+PASS: Caja destructible
+PASS: Enemigo derrotado
+PASS: Checkpoint al avanzar
+PASS: Reaparición en checkpoint
+PASS: Derrota por corazones
+PASS: Jefe protegido al atacar
+PASS: Golpe a jefe vulnerable 0
+PASS: Golpe a jefe vulnerable 1
+PASS: Golpe a jefe vulnerable 2
+PASS: Golpe a jefe vulnerable 3
+PASS: Golpe a jefe vulnerable 4
+PASS: Jefe derrotado tras cinco golpes
+PASS: Guardar y cargar progreso
+PASS: Top diez ordenado
+PASS: Guardado dañado no rompe estado
+PASS: Tolerancia al abandonar suelo
+PASS: Salto durante coyote time
+PASS: Salto anticipado al aterrizar
+PASS: Volver al menú libera nivel
+SYSTEMS: 121 verificaciones aprobadas

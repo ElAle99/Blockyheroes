@@ -1,0 +1,19 @@
+config_version=5
+
+[application]
+config/name="Blocky Heroes"
+config/version="0.3.4"
+config/icon="res://assets/ui/icon.png"
+run/main_scene="res://scenes/main.tscn"
+
+[display]
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/size/window_width_override=1280
+window/size/window_height_override=720
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.08,0.16,0.25,1)

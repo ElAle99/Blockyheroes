@@ -1,0 +1,257 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+PASS ENDING: Exactamente tres estrellas 0/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 0/0/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 0/0/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 0/0/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 0 nivel 0
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 0/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 0/1/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 0/1/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 0/1/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 0 nivel 1
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 0/2
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 0/2/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 0/2/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 0/2/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 0 nivel 2
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 1/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 1/0/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 1/0/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 1/0/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 1 nivel 0
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 1/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 1/1/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 1/1/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 1/1/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 1 nivel 1
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 1/2
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 1/2/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 1/2/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 1/2/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 1 nivel 2
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 2/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 2/0/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 2/0/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 2/0/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 2 nivel 0
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 2/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 2/1/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 2/1/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 2/1/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 2 nivel 1
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 2/2
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 2/2/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 2/2/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 2/2/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 2 nivel 2
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 3/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 3/0/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 3/0/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 3/0/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 3 nivel 0
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 3/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 3/1/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 3/1/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 3/1/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 3 nivel 1
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+PASS ENDING: Exactamente tres estrellas 3/2
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 3/2/0
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 3/2/1
+PASS ENDING: Estrella dentro de límites y fuera de sólidos 3/2/2
+PASS ENDING: Distribución inicio, mitad y final
+PASS ENDING: Portal visible dentro del límite de cámara
+PASS ENDING: Primera estrella se cuenta una sola vez
+PASS ENDING: Contacto repetido no duplica estrellas
+PASS ENDING: Portal bloqueado permite permanecer y regresar
+PASS ENDING: Aviso exacto de estrellas pendientes
+PASS ENDING: E devuelve al desafío, no regala estrella
+PASS ENDING: Checkpoint conserva estrellas pendientes y monedas
+PASS ENDING: Regreso no reactiva persecución completada
+PASS ENDING: Desafío recuperado físicamente por héroe 3 nivel 2
+PASS ENDING: Mover cámara no elimina la tercera estrella
+PASS ENDING: Cruzar la coordenada X sin tocar el portal no gana
+PASS ENDING: Castillo exige jefe derrotado además de tres estrellas
+PASS ENDING: Contacto con portal produce victoria y resultado guardado
+PASS ENDING: Cargar progreso conserva el resultado sin eliminar estrellas de una partida nueva
+PASS ENDING: Portal no duplica la victoria
+PASS ENDING: Reiniciar restaura exactamente tres estrellas
+ENDING: 252 verificaciones aprobadas

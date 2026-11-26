@@ -1,0 +1,92 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: Failed to read the root certificate store.
+   at: get_system_ca_certificates (platform/windows/os_windows.cpp:2582)
+[   0% ] first_scan_filesystem | Started Inicialización del proyecto (5 steps)
+[   0% ] first_scan_filesystem | Escaneando la estructura del archivo...
+[  16% ] first_scan_filesystem | Cargando nombres de clases globales...
+[  33% ] first_scan_filesystem | Verificando GDExtensions...
+[  50% ] first_scan_filesystem | Creando scripts de carga automática...
+[  66% ] first_scan_filesystem | Inicializando plugins...
+[  83% ] first_scan_filesystem | Iniciando escaneo de archivos...
+[ DONE ] first_scan_filesystem
+
+[   0% ] update_scripts_classes | Started Registrando clases globales... (20 steps)
+[   0% ] update_scripts_classes | 
+[   4% ] update_scripts_classes | 
+[   9% ] update_scripts_classes | 
+[  14% ] update_scripts_classes | 
+[  19% ] update_scripts_classes | 
+[  23% ] update_scripts_classes | 
+[  28% ] update_scripts_classes | 
+[  33% ] update_scripts_classes | 
+[  38% ] update_scripts_classes | 
+[  42% ] update_scripts_classes | 
+[  47% ] update_scripts_classes | 
+[  52% ] update_scripts_classes | 
+[  57% ] update_scripts_classes | 
+[  61% ] update_scripts_classes | 
+[  66% ] update_scripts_classes | 
+[  71% ] update_scripts_classes | 
+[  76% ] update_scripts_classes | 
+[  80% ] update_scripts_classes | 
+[  85% ] update_scripts_classes | 
+[  90% ] update_scripts_classes | 
+[ DONE ] update_scripts_classes
+
+[   0% ] _update_scan_actions | Started Escaneando acciones... (13 steps)
+[   0% ] _update_scan_actions | alarm.wav
+[   7% ] _update_scan_actions | impact.wav
+[  14% ] _update_scan_actions | power.wav
+[  21% ] _update_scan_actions | powers.png
+[  28% ] _update_scan_actions | adventure.png
+[  35% ] _update_scan_actions | 0.png
+[  42% ] _update_scan_actions | 1.png
+[  50% ] _update_scan_actions | 2-boss.png
+[  57% ] _update_scan_actions | 2.png
+[  64% ] _update_scan_actions | characters.png
+[  71% ] _update_scan_actions | levels.png
+[  78% ] _update_scan_actions | menu.png
+[  85% ] _update_scan_actions | results.png
+[ DONE ] _update_scan_actions
+
+[   0% ] reimport | Started (Re)Importación de Assets (13 steps)
+[   0% ] reimport | Preparando archivos para reimportarlos...
+[   7% ] reimport | Preparando archivos para reimportarlos...
+[  14% ] reimport | Preparando archivos para reimportarlos...
+[  21% ] reimport | Preparando archivos para reimportarlos...
+[  28% ] reimport | Preparando archivos para reimportarlos...
+[  35% ] reimport | Preparando archivos para reimportarlos...
+[  42% ] reimport | Preparando archivos para reimportarlos...
+[  50% ] reimport | Preparando archivos para reimportarlos...
+[  57% ] reimport | Preparando archivos para reimportarlos...
+[  64% ] reimport | Preparando archivos para reimportarlos...
+[  71% ] reimport | Preparando archivos para reimportarlos...
+[  78% ] reimport | Preparando archivos para reimportarlos...
+[  85% ] reimport | Preparando archivos para reimportarlos...
+[   0% ] reimport | Ejecutando operaciones de pre-reimportación...
+[   0% ] reimport | powers.png
+[   7% ] reimport | adventure.png
+[  14% ] reimport | 0.png
+[  21% ] reimport | 1.png
+[  28% ] reimport | 2-boss.png
+[  35% ] reimport | 2.png
+[  42% ] reimport | characters.png
+[  50% ] reimport | levels.png
+[  57% ] reimport | menu.png
+[  64% ] reimport | results.png
+[  71% ] reimport | powers.png
+[  78% ] reimport | adventure.png
+[  85% ] reimport | 0.png
+[  92% ] reimport | Finalizando la importación de recursos...
+[ DONE ] reimport
+
+[   0% ] reimport | Started (Re)Importación de Assets (13 steps)
+[   0% ] reimport | Ejecutando operaciones post-reimportación...
+[ DONE ] reimport
+
+[   0% ] loading_editor_layout | Started Cargando editor (5 steps)
+[   0% ] loading_editor_layout | Cargando diseño del editor...
+[  16% ] loading_editor_layout | Cargando docks...
+[ DONE ] loading_editor_layout
+
