@@ -2,6 +2,14 @@
 
 Plataformas 2D para Windows x86_64. Conserva los cuatro héroes y el arte de 0.2.0 y añade cinco poderes obtenibles, energía, desafíos físicos, persecución, alarma industrial y un jefe de tres fases. Sin cuentas ni conexión necesaria.
 
+## Descargar y jugar en Windows
+
+1. [Descarga Blocky Heroes 0.3.4 para Windows de 64 bits (ZIP, 56 MB)](https://github.com/ElAle99/Blockyheroes/raw/refs/heads/main/downloads/BlockyHeroes-v0.3.4-Windows.zip).
+2. Haz clic derecho sobre el ZIP y selecciona **Extraer todo**.
+3. Abre la carpeta `BlockyHeroes-v0.3.4` que se extrajo y haz doble clic en `BlockyHeroes.exe`.
+
+Puedes jugar sin instalar Godot ni Python. Mantén la carpeta `LICENSES/` si redistribuyes el juego.
+
 ## Corazones de recuperación
 
 Se añaden 13 corazones al Bosque, 12 a la Fábrica y 14 al Castillo, cerca de checkpoints y en suelo accesible. Cada uno recupera una vida: máximo tres para Niko, Luma y Trix, cuatro para Bloop. Si tienes la vida llena, el corazón permanece disponible. Los nuevos corazones son de un solo uso por intento de nivel y no reaparecen al volver a un checkpoint. El dispensador renovable del jefe se conserva.
@@ -28,9 +36,7 @@ Monedas doradas animadas de doce fotogramas, cristales celestes y estrellas prin
 
 HUD compacto de 98 píxeles (de y=12 a y=110), retrato, corazones, monedas, estrellas, tiempo, icono de poder y energía. Los tutoriales aparecen una vez por zona; los avisos urgentes tienen prioridad. Los controles completos están en el menú y en Pausa → Controles. No hay instrucciones permanentes sobre el suelo.
 
-## Jugar
-
-Descomprime **BlockyHeroes-v0.3.4-Windows.zip** y abre **BlockyHeroes.exe**. Los recursos están embebidos: no necesita Godot, Python ni el PCK del primer prototipo. Mantén `LICENSES/` al redistribuir.
+## Controles
 
 En el workspace, abre `build/windows-v0.3.4/BlockyHeroes.exe`. La versión 0.3.1 sigue en `build/windows-v0.3.1/` y `dist/`. La versión 0.3.0 sigue en `build/windows-v0.3.0/` y sus ZIP en `dist/`. La release 0.2.0 sigue en `build/windows/` y sus ZIP originales en `dist/`. El respaldo previo al desarrollo está en `backups/BlockyHeroes-before-0.3.4-20261106-001945.zip`.
 
